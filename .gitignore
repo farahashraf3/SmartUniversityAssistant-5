@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+data/*.sqlite3
+data/*.sqlite3-*
+.pytest_cache/
+.env
+.env.*
+.DS_Store
+.sis-update-backup-*/
+.ipynb_checkpoints/
+*.sqlite
+*.db
+*.db-*
+*.sqlite-*

@@ -1,0 +1,748 @@
+{
+  "generated_at": "2026-12-25T15:04:22.938708+00:00",
+  "dataset": "Authored synthetic, explicitly annotated held-out sample; not real university measurements.",
+  "train_count": 90,
+  "heldout_count": 20,
+  "heldout_events": 22,
+  "ner_available": true,
+  "extraction": {
+    "rules": {
+      "metrics": {
+        "course_code": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 17,
+          "fp": 0,
+          "fn": 0
+        },
+        "course_name": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_type": {
+          "precision": 0.9091,
+          "recall": 0.9091,
+          "f1": 0.9091,
+          "tp": 20,
+          "fp": 2,
+          "fn": 2
+        },
+        "event_date_normalized": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 14,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_time": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 13,
+          "fp": 0,
+          "fn": 0
+        },
+        "location": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 13,
+          "fp": 0,
+          "fn": 0
+        },
+        "deadline_normalized": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0
+        },
+        "deadline_time": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "micro": {
+        "precision": 0.9794,
+        "recall": 0.9794,
+        "f1": 0.9794,
+        "tp": 95,
+        "fp": 2,
+        "fn": 2
+      },
+      "errors": [
+        {
+          "id": "test-015",
+          "field": "event_type",
+          "expected": [
+            "Registration"
+          ],
+          "actual": [
+            "General"
+          ]
+        },
+        {
+          "id": "test-018",
+          "field": "event_type",
+          "expected": [
+            "General"
+          ],
+          "actual": [
+            "Exam"
+          ]
+        }
+      ]
+    },
+    "model": {
+      "metrics": {
+        "course_code": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 17
+        },
+        "course_name": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 6
+        },
+        "event_type": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 22,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_date_normalized": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 14,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_time": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 13,
+          "fp": 0,
+          "fn": 0
+        },
+        "location": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 13
+        },
+        "deadline_normalized": {
+          "precision": 1.0,
+          "recall": 0.8333,
+          "f1": 0.9091,
+          "tp": 5,
+          "fp": 0,
+          "fn": 1
+        },
+        "deadline_time": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "micro": {
+        "precision": 0.9836,
+        "recall": 0.6186,
+        "f1": 0.7595,
+        "tp": 60,
+        "fp": 1,
+        "fn": 37
+      },
+      "errors": [
+        {
+          "id": "test-001",
+          "field": "course_code",
+          "expected": [
+            "AIE241"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-001",
+          "field": "course_name",
+          "expected": [
+            "Natural Language Processing"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-001",
+          "field": "location",
+          "expected": [
+            "Room B204"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-002",
+          "field": "course_code",
+          "expected": [
+            "CSE261"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-002",
+          "field": "course_name",
+          "expected": [
+            "Computer Network"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-002",
+          "field": "location",
+          "expected": [
+            "Hall 2"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-003",
+          "field": "course_code",
+          "expected": [
+            "CSE281"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-003",
+          "field": "location",
+          "expected": [
+            "Room A101"
+          ],
+          "actual": [
+            "CSE281"
+          ]
+        },
+        {
+          "id": "test-004",
+          "field": "course_code",
+          "expected": [
+            "AIE323"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-004",
+          "field": "course_name",
+          "expected": [
+            "Data Mining"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-005",
+          "field": "course_code",
+          "expected": [
+            "CSE251"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-005",
+          "field": "deadline_normalized",
+          "expected": [
+            "2026-12-30"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-006",
+          "field": "course_code",
+          "expected": [
+            "CSE271"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-007",
+          "field": "course_code",
+          "expected": [
+            "AIE241"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-007",
+          "field": "course_name",
+          "expected": [
+            "Natural Language Processing"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-007",
+          "field": "location",
+          "expected": [
+            "Room C101"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-008",
+          "field": "course_code",
+          "expected": [
+            "CSE251"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-008",
+          "field": "location",
+          "expected": [
+            "Hall 4"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-009",
+          "field": "course_code",
+          "expected": [
+            "CSE281"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-009",
+          "field": "location",
+          "expected": [
+            "Lab 2"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-010",
+          "field": "course_code",
+          "expected": [
+            "AIE323"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-010",
+          "field": "location",
+          "expected": [
+            "Room D301"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-011",
+          "field": "course_code",
+          "expected": [
+            "CSE261"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-011",
+          "field": "location",
+          "expected": [
+            "Hall 5"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-012",
+          "field": "course_code",
+          "expected": [
+            "CSE271"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-012",
+          "field": "location",
+          "expected": [
+            "Building C"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-013",
+          "field": "course_code",
+          "expected": [
+            "AIE323"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "test-019",
+          "field": "course_code",
+          "expected": [
+            "AIE241",
+            "AIE323"
+          ],
+          "actual": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "test-019",
+          "field": "course_name",
+          "expected": [
+            "Natural Language Processing",
+            "Data Mining"
+          ],
+          "actual": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "test-019",
+          "field": "location",
+          "expected": [
+            "Room A201",
+            "Lab 3"
+          ],
+          "actual": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "test-020",
+          "field": "course_code",
+          "expected": [
+            "CSE281",
+            "CSE261"
+          ],
+          "actual": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "test-020",
+          "field": "location",
+          "expected": [
+            "Room P101",
+            "Room M101"
+          ],
+          "actual": [
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "metrics": {
+        "course_code": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 17,
+          "fp": 0,
+          "fn": 0
+        },
+        "course_name": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_type": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 22,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_date_normalized": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 14,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_time": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 13,
+          "fp": 0,
+          "fn": 0
+        },
+        "location": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 13,
+          "fp": 0,
+          "fn": 0
+        },
+        "deadline_normalized": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0
+        },
+        "deadline_time": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "micro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 97,
+        "fp": 0,
+        "fn": 0
+      },
+      "errors": []
+    }
+  },
+  "classification": {
+    "logistic_regression": {
+      "status": "completed",
+      "accuracy": 1.0,
+      "metrics": {
+        "Exam": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Assignment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Lecture": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Room Change": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Registration": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "General": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 18.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 18.0
+        }
+      },
+      "errors": []
+    },
+    "transformer": {
+      "status": "completed",
+      "accuracy": 0.5556,
+      "metrics": {
+        "Exam": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.5,
+          "support": 3.0
+        },
+        "Assignment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Lecture": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "Room Change": {
+          "precision": 0.3,
+          "recall": 1.0,
+          "f1-score": 0.46153846153846156,
+          "support": 3.0
+        },
+        "Registration": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 3.0
+        },
+        "General": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "accuracy": 0.5555555555555556,
+        "macro avg": {
+          "precision": 0.5083333333333333,
+          "recall": 0.5555555555555555,
+          "f1-score": 0.46978021978021983,
+          "support": 18.0
+        },
+        "weighted avg": {
+          "precision": 0.5083333333333333,
+          "recall": 0.5555555555555556,
+          "f1-score": 0.4697802197802198,
+          "support": 18.0
+        }
+      },
+      "errors": [
+        {
+          "id": "test-002",
+          "expected": "Exam",
+          "actual": "Room Change"
+        },
+        {
+          "id": "test-003",
+          "expected": "Exam",
+          "actual": "Registration"
+        },
+        {
+          "id": "test-007",
+          "expected": "Lecture",
+          "actual": "Room Change"
+        },
+        {
+          "id": "test-008",
+          "expected": "Lecture",
+          "actual": "Room Change"
+        },
+        {
+          "id": "test-009",
+          "expected": "Lecture",
+          "actual": "Room Change"
+        },
+        {
+          "id": "test-016",
+          "expected": "General",
+          "actual": "Room Change"
+        },
+        {
+          "id": "test-017",
+          "expected": "General",
+          "actual": "Room Change"
+        },
+        {
+          "id": "test-018",
+          "expected": "General",
+          "actual": "Room Change"
+        }
+      ]
+    }
+  }
+}

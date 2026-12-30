@@ -1,0 +1,23 @@
+test_demo_catalog_upgrade (test_acceptance.Acceptance.test_demo_catalog_upgrade) ... ok
+test_p1_p5_api_persistence (test_acceptance.Acceptance.test_p1_p5_api_persistence) ... ok
+test_p1_preprocessing (test_acceptance.Acceptance.test_p1_preprocessing) ... ok
+test_p2_linking (test_acceptance.Acceptance.test_p2_linking) ... ok
+test_p2_pretrained_ner (test_acceptance.Acceptance.test_p2_pretrained_ner) ... ok
+test_p2_regex (test_acceptance.Acceptance.test_p2_regex) ... ok
+test_p3_classifier_and_baseline (test_acceptance.Acceptance.test_p3_classifier_and_baseline) ... Device set to use cpu
+ok
+test_p4_conflicts_calendar (test_acceptance.Acceptance.test_p4_conflicts_calendar) ... ok
+test_p4_temporal (test_acceptance.Acceptance.test_p4_temporal) ... ok
+test_p5_search (test_acceptance.Acceptance.test_p5_search) ... ok
+test_student_catalog (test_acceptance.Acceptance.test_student_catalog) ... ok
+test_deadline_point_collision (test_sis.SIS.test_deadline_point_collision) ... ok
+test_grade_calculation_persistence_and_csv (test_sis.SIS.test_grade_calculation_persistence_and_csv) ... ok
+test_grade_validation_and_zero (test_sis.SIS.test_grade_validation_and_zero) ... ok
+test_nlp_deadline_and_manual_event_integration (test_sis.SIS.test_nlp_deadline_and_manual_event_integration) ... ok
+test_planner_validation_edit_delete (test_sis.SIS.test_planner_validation_edit_delete) ... ok
+test_true_overlaps_and_non_overlaps (test_sis.SIS.test_true_overlaps_and_non_overlaps) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 10.457s
+
+OK

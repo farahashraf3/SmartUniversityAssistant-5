@@ -1,0 +1,3308 @@
+{
+  "generated_at": "2026-12-26T22:40:50.369332+00:00",
+  "freeze": {
+    "dataset": "audit.json",
+    "sha256": "d11198a1192aa1ec24becabbb0b5c2b6845eb046bbe001a78e6cb992b4707313",
+    "frozen_at_utc": "2026-12-26T22:40:43.449021+00:00",
+    "provenance": "AI-authored synthetic evaluation with explicit reference labels, locked before inference. No independent adjudication.",
+    "code_hashes": {
+      "storage.py": "ef6d5931efd48983c97c000f4c673f0e08ccb5e9c11e72d77c72363eb4d2a0f7",
+      "temporal.py": "73f10a9bc4b9a9190fba542513f60cec1f213c8a067782d73138e7717e71dbb0",
+      "semantic.py": "ffb26f89973722bd37e5880f4582a6bbd9e84c52fe560f9aa2fa2d25afbfb8ce",
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification.py": "d6ee295b493c4303f380c205b7df6c56f11543bdbb7c7256a6f6e3d052ebb729",
+      "preprocessing.py": "e5b3008d4c1a95535737ebba1912837641787a098527e3aa92ee74c2dcf39e5d",
+      "evaluate.py": "7ed2113c94380fd84de8b3c509d14cb3dd73f2f15060bdc015e311de77d2fa17",
+      "pipeline.py": "d0023645fedf8d68db5e351e6c9d01c2c2fd4896d7b545f528166603c6966f4b",
+      "extraction.py": "c841899109933071fd2464b8902dd7f62d0914a7ad56c431d9a95668db0f614c",
+      "sis.py": "3640d0d06af18ee523e051981c27df40d87fd4a86475b350e8efd5c5fdc372d7",
+      "main.py": "a3707c8ed624bc1e89a8756867d93d3a97eefc025c7074cdd3d2484ed06d9bd5",
+      "config.py": "d9b5f11689bb0f713802b7afc0f2e58d781f997109474e00e5189054b30be2af"
+    },
+    "train_sha256": "b3b7354d6be28d2c56a4929bce5455b53d552adf7732b2de0dfd506a20b8a831",
+    "original_holdout_sha256": "d3fbffcc36d59d0c09f3872b38792c776c14f83abc75edba40f5296b815e7e38",
+    "protocol": "18 single events, 3 per class. Compare fixed classifier settings, vary n-gram range. Evaluate extraction on the same 18 notices."
+  },
+  "train_distribution": {
+    "Exam": 15,
+    "Assignment": 15,
+    "Lecture": 15,
+    "Room Change": 15,
+    "Registration": 15,
+    "General": 15
+  },
+  "challenge_distribution": {
+    "Exam": 3,
+    "Assignment": 3,
+    "Lecture": 3,
+    "Room Change": 3,
+    "Registration": 3,
+    "General": 3
+  },
+  "real_university_examples": 0,
+  "challenge_announcements": 18,
+  "challenge_events": 18,
+  "audit_train_vs_development": {
+    "exact_normalized_matches": 0,
+    "near_duplicate_threshold": 0.8,
+    "near_duplicates": 0,
+    "highest_similarity": 0.4287,
+    "nearest_pairs": [
+      {
+        "test_id": "test-001",
+        "reference_id": "train-003",
+        "cosine": 0.1867
+      },
+      {
+        "test_id": "test-002",
+        "reference_id": "train-012",
+        "cosine": 0.2572
+      },
+      {
+        "test_id": "test-003",
+        "reference_id": "train-001",
+        "cosine": 0.1668
+      },
+      {
+        "test_id": "test-004",
+        "reference_id": "train-021",
+        "cosine": 0.4287
+      },
+      {
+        "test_id": "test-005",
+        "reference_id": "train-023",
+        "cosine": 0.2831
+      },
+      {
+        "test_id": "test-006",
+        "reference_id": "train-017",
+        "cosine": 0.1677
+      },
+      {
+        "test_id": "test-007",
+        "reference_id": "train-032",
+        "cosine": 0.2542
+      },
+      {
+        "test_id": "test-008",
+        "reference_id": "train-061",
+        "cosine": 0.2614
+      },
+      {
+        "test_id": "test-009",
+        "reference_id": "train-003",
+        "cosine": 0.26
+      },
+      {
+        "test_id": "test-010",
+        "reference_id": "train-047",
+        "cosine": 0.3579
+      },
+      {
+        "test_id": "test-011",
+        "reference_id": "train-050",
+        "cosine": 0.3456
+      },
+      {
+        "test_id": "test-012",
+        "reference_id": "train-060",
+        "cosine": 0.3885
+      },
+      {
+        "test_id": "test-013",
+        "reference_id": "train-061",
+        "cosine": 0.2557
+      },
+      {
+        "test_id": "test-014",
+        "reference_id": "train-017",
+        "cosine": 0.2567
+      },
+      {
+        "test_id": "test-015",
+        "reference_id": "train-063",
+        "cosine": 0.4099
+      },
+      {
+        "test_id": "test-016",
+        "reference_id": "train-077",
+        "cosine": 0.2665
+      },
+      {
+        "test_id": "test-017",
+        "reference_id": "train-084",
+        "cosine": 0.3318
+      },
+      {
+        "test_id": "test-018",
+        "reference_id": "train-084",
+        "cosine": 0.344
+      },
+      {
+        "test_id": "test-019",
+        "reference_id": "train-008",
+        "cosine": 0.1435
+      },
+      {
+        "test_id": "test-020",
+        "reference_id": "train-041",
+        "cosine": 0.2086
+      }
+    ]
+  },
+  "audit_train_vs_challenge": {
+    "exact_normalized_matches": 0,
+    "near_duplicate_threshold": 0.8,
+    "near_duplicates": 0,
+    "highest_similarity": 0.4498,
+    "nearest_pairs": [
+      {
+        "test_id": "audit-01",
+        "reference_id": "train-015",
+        "cosine": 0.1812
+      },
+      {
+        "test_id": "audit-02",
+        "reference_id": "train-039",
+        "cosine": 0.2378
+      },
+      {
+        "test_id": "audit-03",
+        "reference_id": "train-004",
+        "cosine": 0.2358
+      },
+      {
+        "test_id": "audit-04",
+        "reference_id": "train-038",
+        "cosine": 0.1418
+      },
+      {
+        "test_id": "audit-05",
+        "reference_id": "train-019",
+        "cosine": 0.1998
+      },
+      {
+        "test_id": "audit-06",
+        "reference_id": "train-017",
+        "cosine": 0.4498
+      },
+      {
+        "test_id": "audit-07",
+        "reference_id": "train-061",
+        "cosine": 0.2595
+      },
+      {
+        "test_id": "audit-08",
+        "reference_id": "train-042",
+        "cosine": 0.1432
+      },
+      {
+        "test_id": "audit-09",
+        "reference_id": "train-038",
+        "cosine": 0.2992
+      },
+      {
+        "test_id": "audit-10",
+        "reference_id": "train-054",
+        "cosine": 0.3284
+      },
+      {
+        "test_id": "audit-11",
+        "reference_id": "train-051",
+        "cosine": 0.2569
+      },
+      {
+        "test_id": "audit-12",
+        "reference_id": "train-053",
+        "cosine": 0.2582
+      },
+      {
+        "test_id": "audit-13",
+        "reference_id": "train-066",
+        "cosine": 0.2231
+      },
+      {
+        "test_id": "audit-14",
+        "reference_id": "train-061",
+        "cosine": 0.3585
+      },
+      {
+        "test_id": "audit-15",
+        "reference_id": "train-071",
+        "cosine": 0.1762
+      },
+      {
+        "test_id": "audit-16",
+        "reference_id": "train-086",
+        "cosine": 0.433
+      },
+      {
+        "test_id": "audit-17",
+        "reference_id": "train-081",
+        "cosine": 0.0952
+      },
+      {
+        "test_id": "audit-18",
+        "reference_id": "train-043",
+        "cosine": 0.3354
+      }
+    ]
+  },
+  "audit_development_vs_challenge": {
+    "exact_normalized_matches": 0,
+    "near_duplicate_threshold": 0.8,
+    "near_duplicates": 0,
+    "highest_similarity": 0.415,
+    "nearest_pairs": [
+      {
+        "test_id": "audit-01",
+        "reference_id": "test-011",
+        "cosine": 0.2232
+      },
+      {
+        "test_id": "audit-02",
+        "reference_id": "test-020",
+        "cosine": 0.1325
+      },
+      {
+        "test_id": "audit-03",
+        "reference_id": "test-012",
+        "cosine": 0.0835
+      },
+      {
+        "test_id": "audit-04",
+        "reference_id": "test-006",
+        "cosine": 0.3286
+      },
+      {
+        "test_id": "audit-05",
+        "reference_id": "test-005",
+        "cosine": 0.1422
+      },
+      {
+        "test_id": "audit-06",
+        "reference_id": "test-006",
+        "cosine": 0.3303
+      },
+      {
+        "test_id": "audit-07",
+        "reference_id": "test-008",
+        "cosine": 0.415
+      },
+      {
+        "test_id": "audit-08",
+        "reference_id": "test-008",
+        "cosine": 0.2148
+      },
+      {
+        "test_id": "audit-09",
+        "reference_id": "test-011",
+        "cosine": 0.192
+      },
+      {
+        "test_id": "audit-10",
+        "reference_id": "test-011",
+        "cosine": 0.289
+      },
+      {
+        "test_id": "audit-11",
+        "reference_id": "test-003",
+        "cosine": 0.1999
+      },
+      {
+        "test_id": "audit-12",
+        "reference_id": "test-010",
+        "cosine": 0.2431
+      },
+      {
+        "test_id": "audit-13",
+        "reference_id": "test-013",
+        "cosine": 0.1923
+      },
+      {
+        "test_id": "audit-14",
+        "reference_id": "test-014",
+        "cosine": 0.229
+      },
+      {
+        "test_id": "audit-15",
+        "reference_id": "test-014",
+        "cosine": 0.4076
+      },
+      {
+        "test_id": "audit-16",
+        "reference_id": "test-018",
+        "cosine": 0.1368
+      },
+      {
+        "test_id": "audit-17",
+        "reference_id": "test-016",
+        "cosine": 0.095
+      },
+      {
+        "test_id": "audit-18",
+        "reference_id": "test-018",
+        "cosine": 0.2087
+      }
+    ]
+  },
+  "classification": {
+    "majority": {
+      "accuracy": 0.16666666666666666,
+      "macro_f1": 0.047619047619047616,
+      "correct": 3,
+      "per_class": {
+        "Exam": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "Assignment": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "f1-score": 0.2857142857142857,
+          "support": 3.0
+        },
+        "Lecture": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "Room Change": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "Registration": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "General": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "accuracy": 0.16666666666666666,
+        "macro avg": {
+          "precision": 0.027777777777777776,
+          "recall": 0.16666666666666666,
+          "f1-score": 0.047619047619047616,
+          "support": 18.0
+        },
+        "weighted avg": {
+          "precision": 0.027777777777777776,
+          "recall": 0.16666666666666666,
+          "f1-score": 0.047619047619047616,
+          "support": 18.0
+        }
+      },
+      "predictions": [
+        {
+          "id": "audit-01",
+          "text": "CSE261 students will sit a short quiz tomorrow at 09:15 in Hall 8.",
+          "expected": "Exam",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-02",
+          "text": "AIE323 midterm starts at noon on 11 May 2027 in Room 31.",
+          "expected": "Exam",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-03",
+          "text": "Bring your calculator to the CSE251 written test on 16 May 2027.",
+          "expected": "Exam",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-04",
+          "text": "AIE241 essay due tomorrow at 8 pm.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "audit-05",
+          "text": "Upload your CSE281 project by 12 May 2027 at 17:45.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "audit-06",
+          "text": "CSE271 homework deadline is 20 May 2027.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "audit-07",
+          "text": "Our CSE281 tutorial begins next Sunday at 11 am in Room 38.",
+          "expected": "Lecture",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-08",
+          "text": "Join the AIE241 seminar in Hall 9 on 10 May 2027 at 14:30.",
+          "expected": "Lecture",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-09",
+          "text": "CSE261 lecture tomorrow at noon in Room 18.",
+          "expected": "Lecture",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-10",
+          "text": "AIE323 venue change for tomorrow: Hall 6.",
+          "expected": "Room Change",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-11",
+          "text": "The new room for CSE251 is Room 44.",
+          "expected": "Room Change",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-12",
+          "text": "CSE271 has moved to Lab 6 for 25 May 2027.",
+          "expected": "Room Change",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-13",
+          "text": "Summer enrollment opens on 24 May 2027.",
+          "expected": "Registration",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-14",
+          "text": "Course registration closes tomorrow at noon.",
+          "expected": "Registration",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-15",
+          "text": "Please contact the registrar for enrollment assistance.",
+          "expected": "Registration",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-16",
+          "text": "The library now offers additional digital resources.",
+          "expected": "General",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-17",
+          "text": "Keep your campus ID visible while using the shuttle.",
+          "expected": "General",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "audit-18",
+          "text": "AIE241 reading materials are available on the portal.",
+          "expected": "General",
+          "actual": "Assignment",
+          "correct": false
+        }
+      ]
+    },
+    "unigram_lr": {
+      "accuracy": 0.8888888888888888,
+      "macro_f1": 0.8916666666666666,
+      "correct": 16,
+      "per_class": {
+        "Exam": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "Assignment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Lecture": {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1-score": 0.75,
+          "support": 3.0
+        },
+        "Room Change": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Registration": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "General": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "accuracy": 0.8888888888888888,
+        "macro avg": {
+          "precision": 0.9333333333333332,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8916666666666666,
+          "support": 18.0
+        },
+        "weighted avg": {
+          "precision": 0.9333333333333333,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8916666666666667,
+          "support": 18.0
+        }
+      },
+      "predictions": [
+        {
+          "id": "audit-01",
+          "text": "CSE261 students will sit a short quiz tomorrow at 09:15 in Hall 8.",
+          "expected": "Exam",
+          "actual": "Exam",
+          "correct": true
+        },
+        {
+          "id": "audit-02",
+          "text": "AIE323 midterm starts at noon on 11 May 2027 in Room 31.",
+          "expected": "Exam",
+          "actual": "Lecture",
+          "correct": false
+        },
+        {
+          "id": "audit-03",
+          "text": "Bring your calculator to the CSE251 written test on 16 May 2027.",
+          "expected": "Exam",
+          "actual": "Exam",
+          "correct": true
+        },
+        {
+          "id": "audit-04",
+          "text": "AIE241 essay due tomorrow at 8 pm.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "audit-05",
+          "text": "Upload your CSE281 project by 12 May 2027 at 17:45.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "audit-06",
+          "text": "CSE271 homework deadline is 20 May 2027.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "audit-07",
+          "text": "Our CSE281 tutorial begins next Sunday at 11 am in Room 38.",
+          "expected": "Lecture",
+          "actual": "Lecture",
+          "correct": true
+        },
+        {
+          "id": "audit-08",
+          "text": "Join the AIE241 seminar in Hall 9 on 10 May 2027 at 14:30.",
+          "expected": "Lecture",
+          "actual": "Lecture",
+          "correct": true
+        },
+        {
+          "id": "audit-09",
+          "text": "CSE261 lecture tomorrow at noon in Room 18.",
+          "expected": "Lecture",
+          "actual": "Lecture",
+          "correct": true
+        },
+        {
+          "id": "audit-10",
+          "text": "AIE323 venue change for tomorrow: Hall 6.",
+          "expected": "Room Change",
+          "actual": "Room Change",
+          "correct": true
+        },
+        {
+          "id": "audit-11",
+          "text": "The new room for CSE251 is Room 44.",
+          "expected": "Room Change",
+          "actual": "Room Change",
+          "correct": true
+        },
+        {
+          "id": "audit-12",
+          "text": "CSE271 has moved to Lab 6 for 25 May 2027.",
+          "expected": "Room Change",
+          "actual": "Room Change",
+          "correct": true
+        },
+        {
+          "id": "audit-13",
+          "text": "Summer enrollment opens on 24 May 2027.",
+          "expected": "Registration",
+          "actual": "Registration",
+          "correct": true
+        },
+        {
+          "id": "audit-14",
+          "text": "Course registration closes tomorrow at noon.",
+          "expected": "Registration",
+          "actual": "Registration",
+          "correct": true
+        },
+        {
+          "id": "audit-15",
+          "text": "Please contact the registrar for enrollment assistance.",
+          "expected": "Registration",
+          "actual": "Registration",
+          "correct": true
+        },
+        {
+          "id": "audit-16",
+          "text": "The library now offers additional digital resources.",
+          "expected": "General",
+          "actual": "General",
+          "correct": true
+        },
+        {
+          "id": "audit-17",
+          "text": "Keep your campus ID visible while using the shuttle.",
+          "expected": "General",
+          "actual": "General",
+          "correct": true
+        },
+        {
+          "id": "audit-18",
+          "text": "AIE241 reading materials are available on the portal.",
+          "expected": "General",
+          "actual": "Lecture",
+          "correct": false
+        }
+      ]
+    },
+    "unigram_bigram_lr": {
+      "accuracy": 0.8888888888888888,
+      "macro_f1": 0.8873015873015873,
+      "correct": 16,
+      "per_class": {
+        "Exam": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "Assignment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Lecture": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6666666666666666,
+          "support": 3.0
+        },
+        "Room Change": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Registration": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 3.0
+        },
+        "General": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "accuracy": 0.8888888888888888,
+        "macro avg": {
+          "precision": 0.9027777777777777,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8873015873015873,
+          "support": 18.0
+        },
+        "weighted avg": {
+          "precision": 0.9027777777777778,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8873015873015873,
+          "support": 18.0
+        }
+      },
+      "predictions": [
+        {
+          "id": "audit-01",
+          "text": "CSE261 students will sit a short quiz tomorrow at 09:15 in Hall 8.",
+          "expected": "Exam",
+          "actual": "Exam",
+          "correct": true
+        },
+        {
+          "id": "audit-02",
+          "text": "AIE323 midterm starts at noon on 11 May 2027 in Room 31.",
+          "expected": "Exam",
+          "actual": "Lecture",
+          "correct": false
+        },
+        {
+          "id": "audit-03",
+          "text": "Bring your calculator to the CSE251 written test on 16 May 2027.",
+          "expected": "Exam",
+          "actual": "Exam",
+          "correct": true
+        },
+        {
+          "id": "audit-04",
+          "text": "AIE241 essay due tomorrow at 8 pm.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "audit-05",
+          "text": "Upload your CSE281 project by 12 May 2027 at 17:45.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "audit-06",
+          "text": "CSE271 homework deadline is 20 May 2027.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "audit-07",
+          "text": "Our CSE281 tutorial begins next Sunday at 11 am in Room 38.",
+          "expected": "Lecture",
+          "actual": "Registration",
+          "correct": false
+        },
+        {
+          "id": "audit-08",
+          "text": "Join the AIE241 seminar in Hall 9 on 10 May 2027 at 14:30.",
+          "expected": "Lecture",
+          "actual": "Lecture",
+          "correct": true
+        },
+        {
+          "id": "audit-09",
+          "text": "CSE261 lecture tomorrow at noon in Room 18.",
+          "expected": "Lecture",
+          "actual": "Lecture",
+          "correct": true
+        },
+        {
+          "id": "audit-10",
+          "text": "AIE323 venue change for tomorrow: Hall 6.",
+          "expected": "Room Change",
+          "actual": "Room Change",
+          "correct": true
+        },
+        {
+          "id": "audit-11",
+          "text": "The new room for CSE251 is Room 44.",
+          "expected": "Room Change",
+          "actual": "Room Change",
+          "correct": true
+        },
+        {
+          "id": "audit-12",
+          "text": "CSE271 has moved to Lab 6 for 25 May 2027.",
+          "expected": "Room Change",
+          "actual": "Room Change",
+          "correct": true
+        },
+        {
+          "id": "audit-13",
+          "text": "Summer enrollment opens on 24 May 2027.",
+          "expected": "Registration",
+          "actual": "Registration",
+          "correct": true
+        },
+        {
+          "id": "audit-14",
+          "text": "Course registration closes tomorrow at noon.",
+          "expected": "Registration",
+          "actual": "Registration",
+          "correct": true
+        },
+        {
+          "id": "audit-15",
+          "text": "Please contact the registrar for enrollment assistance.",
+          "expected": "Registration",
+          "actual": "Registration",
+          "correct": true
+        },
+        {
+          "id": "audit-16",
+          "text": "The library now offers additional digital resources.",
+          "expected": "General",
+          "actual": "General",
+          "correct": true
+        },
+        {
+          "id": "audit-17",
+          "text": "Keep your campus ID visible while using the shuttle.",
+          "expected": "General",
+          "actual": "General",
+          "correct": true
+        },
+        {
+          "id": "audit-18",
+          "text": "AIE241 reading materials are available on the portal.",
+          "expected": "General",
+          "actual": "General",
+          "correct": true
+        }
+      ]
+    }
+  },
+  "majority_tie_label": "Assignment",
+  "extraction": {
+    "rules": {
+      "metrics": {
+        "course_code": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 13,
+          "fp": 0,
+          "fn": 0
+        },
+        "course_name": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_type": {
+          "precision": 0.9444,
+          "recall": 0.9444,
+          "f1": 0.9444,
+          "tp": 17,
+          "fp": 1,
+          "fn": 1
+        },
+        "event_date_normalized": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_time": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0
+        },
+        "location": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 8,
+          "fp": 0,
+          "fn": 0
+        },
+        "deadline_normalized": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "deadline_time": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "micro": {
+        "precision": 0.9833,
+        "recall": 0.9833,
+        "f1": 0.9833,
+        "tp": 59,
+        "fp": 1,
+        "fn": 1
+      },
+      "errors": [
+        {
+          "id": "audit-04",
+          "field": "event_type",
+          "expected": [
+            "Assignment"
+          ],
+          "actual": [
+            "General"
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "id": "audit-01",
+          "expected": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-04",
+              "event_time": "09:15",
+              "location": "Hall 8",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-04",
+              "event_time": "09:15",
+              "location": "Hall 8",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-02",
+          "expected": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-11",
+              "event_time": "12:00",
+              "location": "Room 31",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-11",
+              "event_time": "12:00",
+              "location": "Room 31",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-03",
+          "expected": [
+            {
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-16",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-16",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-04",
+          "expected": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-04",
+              "deadline_time": "20:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-04",
+              "deadline_time": "20:00"
+            }
+          ]
+        },
+        {
+          "id": "audit-05",
+          "expected": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-12",
+              "deadline_time": "17:45"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-12",
+              "deadline_time": "17:45"
+            }
+          ]
+        },
+        {
+          "id": "audit-06",
+          "expected": [
+            {
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-20",
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-20",
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-07",
+          "expected": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-09",
+              "event_time": "11:00",
+              "location": "Room 38",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-09",
+              "event_time": "11:00",
+              "location": "Room 38",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-08",
+          "expected": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-10",
+              "event_time": "14:30",
+              "location": "Hall 9",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-10",
+              "event_time": "14:30",
+              "location": "Hall 9",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-09",
+          "expected": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-04",
+              "event_time": "12:00",
+              "location": "Room 18",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-04",
+              "event_time": "12:00",
+              "location": "Room 18",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-10",
+          "expected": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-05-04",
+              "event_time": null,
+              "location": "Hall 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-05-04",
+              "event_time": null,
+              "location": "Hall 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-11",
+          "expected": [
+            {
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": "Room 44",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": "Room 44",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-12",
+          "expected": [
+            {
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-05-25",
+              "event_time": null,
+              "location": "Lab 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-05-25",
+              "event_time": null,
+              "location": "Lab 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-13",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": "2027-05-24",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": "2027-05-24",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-14",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-04",
+              "deadline_time": "12:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-04",
+              "deadline_time": "12:00"
+            }
+          ]
+        },
+        {
+          "id": "audit-15",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-16",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-17",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-18",
+          "expected": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        }
+      ]
+    },
+    "model": {
+      "metrics": {
+        "course_code": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 13
+        },
+        "course_name": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_type": {
+          "precision": 0.8889,
+          "recall": 0.8889,
+          "f1": 0.8889,
+          "tp": 16,
+          "fp": 2,
+          "fn": 2
+        },
+        "event_date_normalized": {
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8,
+          "tp": 6,
+          "fp": 0,
+          "fn": 3
+        },
+        "event_time": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75,
+          "tp": 3,
+          "fp": 0,
+          "fn": 2
+        },
+        "location": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 8
+        },
+        "deadline_normalized": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "deadline_time": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "micro": {
+        "precision": 0.9412,
+        "recall": 0.5333,
+        "f1": 0.6809,
+        "tp": 32,
+        "fp": 2,
+        "fn": 28
+      },
+      "errors": [
+        {
+          "id": "audit-01",
+          "field": "course_code",
+          "expected": [
+            "CSE261"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-01",
+          "field": "event_time",
+          "expected": [
+            "09:15"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-01",
+          "field": "location",
+          "expected": [
+            "Hall 8"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-02",
+          "field": "course_code",
+          "expected": [
+            "AIE323"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-02",
+          "field": "event_type",
+          "expected": [
+            "Exam"
+          ],
+          "actual": [
+            "Lecture"
+          ]
+        },
+        {
+          "id": "audit-02",
+          "field": "event_date_normalized",
+          "expected": [
+            "2027-05-11"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-02",
+          "field": "location",
+          "expected": [
+            "Room 31"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-03",
+          "field": "course_code",
+          "expected": [
+            "CSE251"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-04",
+          "field": "course_code",
+          "expected": [
+            "AIE241"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-05",
+          "field": "course_code",
+          "expected": [
+            "CSE281"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-06",
+          "field": "course_code",
+          "expected": [
+            "CSE271"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-07",
+          "field": "course_code",
+          "expected": [
+            "CSE281"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-07",
+          "field": "event_type",
+          "expected": [
+            "Lecture"
+          ],
+          "actual": [
+            "Registration"
+          ]
+        },
+        {
+          "id": "audit-07",
+          "field": "event_date_normalized",
+          "expected": [
+            "2027-05-09"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-07",
+          "field": "location",
+          "expected": [
+            "Room 38"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-08",
+          "field": "course_code",
+          "expected": [
+            "AIE241"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-08",
+          "field": "event_time",
+          "expected": [
+            "14:30"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-08",
+          "field": "location",
+          "expected": [
+            "Hall 9"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-09",
+          "field": "course_code",
+          "expected": [
+            "CSE261"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-09",
+          "field": "event_date_normalized",
+          "expected": [
+            "2027-05-04"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-09",
+          "field": "location",
+          "expected": [
+            "Room 18"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-10",
+          "field": "course_code",
+          "expected": [
+            "AIE323"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-10",
+          "field": "location",
+          "expected": [
+            "Hall 6"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-11",
+          "field": "course_code",
+          "expected": [
+            "CSE251"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-11",
+          "field": "location",
+          "expected": [
+            "Room 44"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-12",
+          "field": "course_code",
+          "expected": [
+            "CSE271"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-12",
+          "field": "location",
+          "expected": [
+            "Lab 6"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "audit-18",
+          "field": "course_code",
+          "expected": [
+            "AIE241"
+          ],
+          "actual": [
+            null
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "id": "audit-01",
+          "expected": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-04",
+              "event_time": "09:15",
+              "location": "Hall 8",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-04",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-02",
+          "expected": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-11",
+              "event_time": "12:00",
+              "location": "Room 31",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": null,
+              "event_time": "12:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-03",
+          "expected": [
+            {
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-16",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-16",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-04",
+          "expected": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-04",
+              "deadline_time": "20:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-04",
+              "deadline_time": "20:00"
+            }
+          ]
+        },
+        {
+          "id": "audit-05",
+          "expected": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-12",
+              "deadline_time": "17:45"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-12",
+              "deadline_time": "17:45"
+            }
+          ]
+        },
+        {
+          "id": "audit-06",
+          "expected": [
+            {
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-20",
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-20",
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-07",
+          "expected": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-09",
+              "event_time": "11:00",
+              "location": "Room 38",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": "11:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-08",
+          "expected": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-10",
+              "event_time": "14:30",
+              "location": "Hall 9",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-10",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-09",
+          "expected": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-04",
+              "event_time": "12:00",
+              "location": "Room 18",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": null,
+              "event_time": "12:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-10",
+          "expected": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-05-04",
+              "event_time": null,
+              "location": "Hall 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-05-04",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-11",
+          "expected": [
+            {
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": "Room 44",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-12",
+          "expected": [
+            {
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-05-25",
+              "event_time": null,
+              "location": "Lab 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-05-25",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-13",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": "2027-05-24",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": "2027-05-24",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-14",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-04",
+              "deadline_time": "12:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-04",
+              "deadline_time": "12:00"
+            }
+          ]
+        },
+        {
+          "id": "audit-15",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-16",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-17",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-18",
+          "expected": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "metrics": {
+        "course_code": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 13,
+          "fp": 0,
+          "fn": 0
+        },
+        "course_name": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_type": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 18,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_date_normalized": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 9,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_time": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0
+        },
+        "location": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 8,
+          "fp": 0,
+          "fn": 0
+        },
+        "deadline_normalized": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "deadline_time": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "micro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 60,
+        "fp": 0,
+        "fn": 0
+      },
+      "errors": [],
+      "predictions": [
+        {
+          "id": "audit-01",
+          "expected": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-04",
+              "event_time": "09:15",
+              "location": "Hall 8",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-04",
+              "event_time": "09:15",
+              "location": "Hall 8",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-02",
+          "expected": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-11",
+              "event_time": "12:00",
+              "location": "Room 31",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-11",
+              "event_time": "12:00",
+              "location": "Room 31",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-03",
+          "expected": [
+            {
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-16",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-05-16",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-04",
+          "expected": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-04",
+              "deadline_time": "20:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-04",
+              "deadline_time": "20:00"
+            }
+          ]
+        },
+        {
+          "id": "audit-05",
+          "expected": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-12",
+              "deadline_time": "17:45"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-12",
+              "deadline_time": "17:45"
+            }
+          ]
+        },
+        {
+          "id": "audit-06",
+          "expected": [
+            {
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-20",
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-20",
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-07",
+          "expected": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-09",
+              "event_time": "11:00",
+              "location": "Room 38",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-09",
+              "event_time": "11:00",
+              "location": "Room 38",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-08",
+          "expected": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-10",
+              "event_time": "14:30",
+              "location": "Hall 9",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-10",
+              "event_time": "14:30",
+              "location": "Hall 9",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-09",
+          "expected": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-04",
+              "event_time": "12:00",
+              "location": "Room 18",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-05-04",
+              "event_time": "12:00",
+              "location": "Room 18",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-10",
+          "expected": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-05-04",
+              "event_time": null,
+              "location": "Hall 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-05-04",
+              "event_time": null,
+              "location": "Hall 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-11",
+          "expected": [
+            {
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": "Room 44",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": "Room 44",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-12",
+          "expected": [
+            {
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-05-25",
+              "event_time": null,
+              "location": "Lab 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-05-25",
+              "event_time": null,
+              "location": "Lab 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-13",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": "2027-05-24",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": "2027-05-24",
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-14",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-04",
+              "deadline_time": "12:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-05-04",
+              "deadline_time": "12:00"
+            }
+          ]
+        },
+        {
+          "id": "audit-15",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-16",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-17",
+          "expected": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "audit-18",
+          "expected": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "example": {
+    "id": "audit-01",
+    "text": "CSE261 students will sit a short quiz tomorrow at 09:15 in Hall 8.",
+    "reference_date": "2027-05-03",
+    "expected": {
+      "course_code": "CSE261",
+      "course_name": null,
+      "event_type": "Exam",
+      "event_date_normalized": "2027-05-04",
+      "event_time": "09:15",
+      "location": "Hall 8",
+      "deadline_normalized": null,
+      "deadline_time": null
+    },
+    "tokens": [
+      {
+        "text": "CSE261",
+        "lemma": "CSE261",
+        "pos": "PROPN",
+        "start": 0,
+        "end": 6
+      },
+      {
+        "text": "students",
+        "lemma": "student",
+        "pos": "NOUN",
+        "start": 7,
+        "end": 15
+      },
+      {
+        "text": "will",
+        "lemma": "will",
+        "pos": "AUX",
+        "start": 16,
+        "end": 20
+      },
+      {
+        "text": "sit",
+        "lemma": "sit",
+        "pos": "VERB",
+        "start": 21,
+        "end": 24
+      },
+      {
+        "text": "a",
+        "lemma": "a",
+        "pos": "DET",
+        "start": 25,
+        "end": 26
+      },
+      {
+        "text": "short",
+        "lemma": "short",
+        "pos": "ADJ",
+        "start": 27,
+        "end": 32
+      },
+      {
+        "text": "quiz",
+        "lemma": "quiz",
+        "pos": "NOUN",
+        "start": 33,
+        "end": 37
+      },
+      {
+        "text": "tomorrow",
+        "lemma": "tomorrow",
+        "pos": "NOUN",
+        "start": 38,
+        "end": 46
+      },
+      {
+        "text": "at",
+        "lemma": "at",
+        "pos": "ADP",
+        "start": 47,
+        "end": 49
+      },
+      {
+        "text": "09:15",
+        "lemma": "09:15",
+        "pos": "NUM",
+        "start": 50,
+        "end": 55
+      },
+      {
+        "text": "in",
+        "lemma": "in",
+        "pos": "ADP",
+        "start": 56,
+        "end": 58
+      },
+      {
+        "text": "Hall",
+        "lemma": "Hall",
+        "pos": "PROPN",
+        "start": 59,
+        "end": 63
+      },
+      {
+        "text": "8",
+        "lemma": "8",
+        "pos": "NUM",
+        "start": 64,
+        "end": 65
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "start": 65,
+        "end": 66
+      }
+    ],
+    "normalized": "cse261 students will sit a short quiz tomorrow at 09:15 in hall 8.",
+    "filtered_tokens": [
+      "CSE261",
+      "student",
+      "sit",
+      "short",
+      "quiz",
+      "tomorrow",
+      "at",
+      "09:15",
+      "Hall",
+      "8",
+      "."
+    ],
+    "vector_shape": [
+      1,
+      692
+    ],
+    "nonzero": 8,
+    "top_features": [
+      {
+        "feature": "short",
+        "weight": 0.4539
+      },
+      {
+        "feature": "hall",
+        "weight": 0.3886
+      },
+      {
+        "feature": "quiz",
+        "weight": 0.3886
+      },
+      {
+        "feature": "tomorrow",
+        "weight": 0.3504
+      },
+      {
+        "feature": "students",
+        "weight": 0.3233
+      },
+      {
+        "feature": "at",
+        "weight": 0.3122
+      },
+      {
+        "feature": "will",
+        "weight": 0.2933
+      },
+      {
+        "feature": "in",
+        "weight": 0.2851
+      }
+    ],
+    "classifier_label": "Exam",
+    "classifier_confidence": 0.4501945159038912,
+    "actual": {
+      "course_code": "CSE261",
+      "course_name": null,
+      "event_type": "Exam",
+      "event_date_normalized": "2027-05-04",
+      "event_time": "09:15",
+      "location": "Hall 8",
+      "deadline_normalized": null,
+      "deadline_time": null
+    },
+    "provenance": {
+      "event_type": [
+        {
+          "sentence_id": 1,
+          "start": 0,
+          "end": 66,
+          "text": "CSE261 students will sit a short quiz tomorrow at 09:15 in Hall 8.",
+          "method": "TF-IDF + Logistic Regression"
+        }
+      ],
+      "course_code": {
+        "sentence_id": 1,
+        "start": 0,
+        "end": 6,
+        "text": "CSE261",
+        "method": "regex"
+      },
+      "event_date_raw": {
+        "sentence_id": 1,
+        "start": 38,
+        "end": 46,
+        "text": "tomorrow",
+        "method": "regex"
+      },
+      "event_time_raw": {
+        "sentence_id": 1,
+        "start": 50,
+        "end": 55,
+        "text": "09:15",
+        "method": "regex"
+      },
+      "location": {
+        "sentence_id": 1,
+        "start": 59,
+        "end": 65,
+        "text": "Hall 8",
+        "method": "regex"
+      }
+    }
+  },
+  "audit_discussion_holdout": {
+    "exact_normalized_matches": 0,
+    "near_duplicate_threshold": 0.8,
+    "near_duplicates": 0,
+    "highest_similarity": 0.3987,
+    "nearest_pairs": [
+      {
+        "test_id": "audit-01",
+        "reference_id": "fresh-09",
+        "cosine": 0.2343
+      },
+      {
+        "test_id": "audit-02",
+        "reference_id": "fresh-03",
+        "cosine": 0.192
+      },
+      {
+        "test_id": "audit-03",
+        "reference_id": "fresh-01",
+        "cosine": 0.1563
+      },
+      {
+        "test_id": "audit-04",
+        "reference_id": "fresh-06",
+        "cosine": 0.1806
+      },
+      {
+        "test_id": "audit-05",
+        "reference_id": "fresh-04",
+        "cosine": 0.2821
+      },
+      {
+        "test_id": "audit-06",
+        "reference_id": "fresh-04",
+        "cosine": 0.1002
+      },
+      {
+        "test_id": "audit-07",
+        "reference_id": "fresh-03",
+        "cosine": 0.1809
+      },
+      {
+        "test_id": "audit-08",
+        "reference_id": "fresh-09",
+        "cosine": 0.2357
+      },
+      {
+        "test_id": "audit-09",
+        "reference_id": "fresh-20",
+        "cosine": 0.1876
+      },
+      {
+        "test_id": "audit-10",
+        "reference_id": "fresh-09",
+        "cosine": 0.1959
+      },
+      {
+        "test_id": "audit-11",
+        "reference_id": "fresh-12",
+        "cosine": 0.284
+      },
+      {
+        "test_id": "audit-12",
+        "reference_id": "fresh-04",
+        "cosine": 0.0922
+      },
+      {
+        "test_id": "audit-13",
+        "reference_id": "fresh-13",
+        "cosine": 0.1656
+      },
+      {
+        "test_id": "audit-14",
+        "reference_id": "fresh-15",
+        "cosine": 0.3987
+      },
+      {
+        "test_id": "audit-15",
+        "reference_id": "fresh-15",
+        "cosine": 0.1486
+      },
+      {
+        "test_id": "audit-16",
+        "reference_id": "fresh-18",
+        "cosine": 0.1251
+      },
+      {
+        "test_id": "audit-17",
+        "reference_id": "fresh-16",
+        "cosine": 0.0834
+      },
+      {
+        "test_id": "audit-18",
+        "reference_id": "fresh-17",
+        "cosine": 0.1944
+      }
+    ]
+  },
+  "audit_release_cases": {
+    "exact_normalized_matches": 0,
+    "near_duplicate_threshold": 0.8,
+    "near_duplicates": 0,
+    "highest_similarity": 0.3192,
+    "nearest_pairs": [
+      {
+        "test_id": "audit-01",
+        "reference_id": "3",
+        "cosine": 0.1522
+      },
+      {
+        "test_id": "audit-02",
+        "reference_id": "0",
+        "cosine": 0.2573
+      },
+      {
+        "test_id": "audit-03",
+        "reference_id": "5",
+        "cosine": 0.0932
+      },
+      {
+        "test_id": "audit-04",
+        "reference_id": "6",
+        "cosine": 0.3192
+      },
+      {
+        "test_id": "audit-05",
+        "reference_id": "6",
+        "cosine": 0.1762
+      },
+      {
+        "test_id": "audit-06",
+        "reference_id": "9",
+        "cosine": 0.2776
+      },
+      {
+        "test_id": "audit-07",
+        "reference_id": "2",
+        "cosine": 0.2941
+      },
+      {
+        "test_id": "audit-08",
+        "reference_id": "0",
+        "cosine": 0.2276
+      },
+      {
+        "test_id": "audit-09",
+        "reference_id": "7",
+        "cosine": 0.3159
+      },
+      {
+        "test_id": "audit-10",
+        "reference_id": "6",
+        "cosine": 0.1708
+      },
+      {
+        "test_id": "audit-11",
+        "reference_id": "4",
+        "cosine": 0.175
+      },
+      {
+        "test_id": "audit-12",
+        "reference_id": "3",
+        "cosine": 0.0944
+      },
+      {
+        "test_id": "audit-13",
+        "reference_id": "9",
+        "cosine": 0.05
+      },
+      {
+        "test_id": "audit-14",
+        "reference_id": "6",
+        "cosine": 0.1231
+      },
+      {
+        "test_id": "audit-15",
+        "reference_id": "5",
+        "cosine": 0.0316
+      },
+      {
+        "test_id": "audit-16",
+        "reference_id": "2",
+        "cosine": 0.0144
+      },
+      {
+        "test_id": "audit-17",
+        "reference_id": "5",
+        "cosine": 0.0132
+      },
+      {
+        "test_id": "audit-18",
+        "reference_id": "2",
+        "cosine": 0.0737
+      }
+    ]
+  }
+}

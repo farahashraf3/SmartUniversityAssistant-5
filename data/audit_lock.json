@@ -1,0 +1,23 @@
+{
+  "dataset": "audit.json",
+  "sha256": "d11198a1192aa1ec24becabbb0b5c2b6845eb046bbe001a78e6cb992b4707313",
+  "frozen_at_utc": "2026-12-26T22:40:43.449021+00:00",
+  "provenance": "AI-authored synthetic evaluation with explicit reference labels, locked before inference. No independent adjudication.",
+  "code_hashes": {
+    "storage.py": "ef6d5931efd48983c97c000f4c673f0e08ccb5e9c11e72d77c72363eb4d2a0f7",
+    "temporal.py": "73f10a9bc4b9a9190fba542513f60cec1f213c8a067782d73138e7717e71dbb0",
+    "semantic.py": "ffb26f89973722bd37e5880f4582a6bbd9e84c52fe560f9aa2fa2d25afbfb8ce",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "classification.py": "d6ee295b493c4303f380c205b7df6c56f11543bdbb7c7256a6f6e3d052ebb729",
+    "preprocessing.py": "e5b3008d4c1a95535737ebba1912837641787a098527e3aa92ee74c2dcf39e5d",
+    "evaluate.py": "7ed2113c94380fd84de8b3c509d14cb3dd73f2f15060bdc015e311de77d2fa17",
+    "pipeline.py": "d0023645fedf8d68db5e351e6c9d01c2c2fd4896d7b545f528166603c6966f4b",
+    "extraction.py": "c841899109933071fd2464b8902dd7f62d0914a7ad56c431d9a95668db0f614c",
+    "sis.py": "3640d0d06af18ee523e051981c27df40d87fd4a86475b350e8efd5c5fdc372d7",
+    "main.py": "a3707c8ed624bc1e89a8756867d93d3a97eefc025c7074cdd3d2484ed06d9bd5",
+    "config.py": "d9b5f11689bb0f713802b7afc0f2e58d781f997109474e00e5189054b30be2af"
+  },
+  "train_sha256": "b3b7354d6be28d2c56a4929bce5455b53d552adf7732b2de0dfd506a20b8a831",
+  "original_holdout_sha256": "d3fbffcc36d59d0c09f3872b38792c776c14f83abc75edba40f5296b815e7e38",
+  "protocol": "18 single events, 3 per class. Compare fixed classifier settings, vary n-gram range. Evaluate extraction on the same 18 notices."
+}

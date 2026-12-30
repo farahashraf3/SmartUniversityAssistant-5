@@ -1,0 +1,362 @@
+[
+  {
+    "id": "test-001",
+    "text": "AIE241 (Natural Language Processing) midterm exam is scheduled for 29 December 2026 at 10:00 am. It will take place in Room B204.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Exam",
+        "course_code": "AIE241",
+        "course_name": "Natural Language Processing",
+        "event_date_normalized": "2026-12-29",
+        "event_time": "10:00",
+        "location": "Room B204",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-002",
+    "text": "CSE261 (Computer Network) quiz will take place next Sunday at 11 am in Hall 2.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Exam",
+        "course_code": "CSE261",
+        "course_name": "Computer Network",
+        "event_date_normalized": "2026-12-27",
+        "event_time": "11:00",
+        "location": "Hall 2",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-003",
+    "text": "The final exam for CSE281 is on January 4, 2027 at 9:30 am in Room A101.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Exam",
+        "course_code": "CSE281",
+        "course_name": null,
+        "event_date_normalized": "2027-01-04",
+        "event_time": "09:30",
+        "location": "Room A101",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-004",
+    "text": "AIE323 (Data Mining) assignment is due by 28 December 2026 at 5 pm.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Assignment",
+        "course_code": "AIE323",
+        "course_name": "Data Mining",
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": "2026-12-28",
+        "deadline_time": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "test-005",
+    "text": "CSE251 project report. Please submit it before 30/12/2026 at noon.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Assignment",
+        "course_code": "CSE251",
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": "2026-12-30",
+        "deadline_time": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "test-006",
+    "text": "Submit the CSE271 homework by tomorrow at 8 pm.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Assignment",
+        "course_code": "CSE271",
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": "2026-12-26",
+        "deadline_time": "20:00"
+      }
+    ]
+  },
+  {
+    "id": "test-007",
+    "text": "AIE241 (Natural Language Processing) lecture will take place on 28 December 2026 at 10 am in Room C101.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Lecture",
+        "course_code": "AIE241",
+        "course_name": "Natural Language Processing",
+        "event_date_normalized": "2026-12-28",
+        "event_time": "10:00",
+        "location": "Room C101",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-008",
+    "text": "CSE251 seminar begins next Sunday at 2 pm in Hall 4.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Lecture",
+        "course_code": "CSE251",
+        "course_name": null,
+        "event_date_normalized": "2026-12-27",
+        "event_time": "14:00",
+        "location": "Hall 4",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-009",
+    "text": "CSE281 workshop is scheduled for 2027-01-06 at 13:30 in Lab 2.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Lecture",
+        "course_code": "CSE281",
+        "course_name": null,
+        "event_date_normalized": "2027-01-06",
+        "event_time": "13:30",
+        "location": "Lab 2",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-010",
+    "text": "The AIE323 lecture has moved to Room D301 on 29 December 2026 at 9 am.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Room Change",
+        "course_code": "AIE323",
+        "course_name": null,
+        "event_date_normalized": "2026-12-29",
+        "event_time": "09:00",
+        "location": "Room D301",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-011",
+    "text": "Room change for CSE261: the class will meet in Hall 5 tomorrow at 10 am.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Room Change",
+        "course_code": "CSE261",
+        "course_name": null,
+        "event_date_normalized": "2026-12-26",
+        "event_time": "10:00",
+        "location": "Hall 5",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-012",
+    "text": "The CSE271 seminar is relocated to Building C on 2027-01-05.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Room Change",
+        "course_code": "CSE271",
+        "course_name": null,
+        "event_date_normalized": "2027-01-05",
+        "event_time": null,
+        "location": "Building C",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-013",
+    "text": "Registration for AIE323 opens on 3 January 2027 at 9 am.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Registration",
+        "course_code": "AIE323",
+        "course_name": null,
+        "event_date_normalized": "2027-01-03",
+        "event_time": "09:00",
+        "location": null,
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-014",
+    "text": "Enrollment closes by Friday midnight. Contact registration@galala.edu.eg for assistance.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Registration",
+        "course_code": null,
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": "2026-12-26",
+        "deadline_time": "00:00"
+      }
+    ]
+  },
+  {
+    "id": "test-015",
+    "text": "Register for electives by 31 December 2026 at noon. The fee is EGP 500.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Registration",
+        "course_code": null,
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": "2026-12-31",
+        "deadline_time": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "test-016",
+    "text": "The student affairs office has issued updated campus guidelines.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "General",
+        "course_code": null,
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-017",
+    "text": "Dr. Mona Ali from Galala University announced that campus services are available.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "General",
+        "course_code": null,
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-018",
+    "text": "Library services are available online at https://example.org/library.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "General",
+        "course_code": null,
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-019",
+    "text": "AIE241 (Natural Language Processing) final exam is on 29 December 2026 at 10 am. It will be held in Room A201. Submit the practice sheet by 28 December 2026 at 6 pm. AIE323 (Data Mining) lecture is on 30 December 2026 at 11 am in Lab 3.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Exam",
+        "course_code": "AIE241",
+        "course_name": "Natural Language Processing",
+        "event_date_normalized": "2026-12-29",
+        "event_time": "10:00",
+        "location": "Room A201",
+        "deadline_normalized": "2026-12-28",
+        "deadline_time": "18:00"
+      },
+      {
+        "event_type": "Lecture",
+        "course_code": "AIE323",
+        "course_name": "Data Mining",
+        "event_date_normalized": "2026-12-30",
+        "event_time": "11:00",
+        "location": "Lab 3",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "test-020",
+    "text": "CSE281 examination is on 4 January 2027 at 9 am in Room P101; CSE261 tutorial takes place on 5 January 2027 at 11 am in Room M101.",
+    "reference_date": "2026-12-25",
+    "events": [
+      {
+        "event_type": "Exam",
+        "course_code": "CSE281",
+        "course_name": null,
+        "event_date_normalized": "2027-01-04",
+        "event_time": "09:00",
+        "location": "Room P101",
+        "deadline_normalized": null,
+        "deadline_time": null
+      },
+      {
+        "event_type": "Lecture",
+        "course_code": "CSE261",
+        "course_name": null,
+        "event_date_normalized": "2027-01-05",
+        "event_time": "11:00",
+        "location": "Room M101",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "model": "typeform/distilbert-base-uncased-mnli",
+  "accuracy": 0.4444444444444444,
+  "macro_f1": 0.39444444444444443,
+  "correct": 8,
+  "predictions": [
+    {
+      "id": "audit-01",
+      "expected": "Exam",
+      "actual": "Exam",
+      "text": "CSE261 students will sit a short quiz tomorrow at 09:15 in Hall 8."
+    },
+    {
+      "id": "audit-02",
+      "expected": "Exam",
+      "actual": "Room Change",
+      "text": "AIE323 midterm starts at noon on 11 May 2027 in Room 31."
+    },
+    {
+      "id": "audit-03",
+      "expected": "Exam",
+      "actual": "Exam",
+      "text": "Bring your calculator to the CSE251 written test on 16 May 2027."
+    },
+    {
+      "id": "audit-04",
+      "expected": "Assignment",
+      "actual": "Registration",
+      "text": "AIE241 essay due tomorrow at 8 pm."
+    },
+    {
+      "id": "audit-05",
+      "expected": "Assignment",
+      "actual": "Room Change",
+      "text": "Upload your CSE281 project by 12 May 2027 at 17:45."
+    },
+    {
+      "id": "audit-06",
+      "expected": "Assignment",
+      "actual": "Assignment",
+      "text": "CSE271 homework deadline is 20 May 2027."
+    },
+    {
+      "id": "audit-07",
+      "expected": "Lecture",
+      "actual": "Room Change",
+      "text": "Our CSE281 tutorial begins next Sunday at 11 am in Room 38."
+    },
+    {
+      "id": "audit-08",
+      "expected": "Lecture",
+      "actual": "Room Change",
+      "text": "Join the AIE241 seminar in Hall 9 on 10 May 2027 at 14:30."
+    },
+    {
+      "id": "audit-09",
+      "expected": "Lecture",
+      "actual": "Room Change",
+      "text": "CSE261 lecture tomorrow at noon in Room 18."
+    },
+    {
+      "id": "audit-10",
+      "expected": "Room Change",
+      "actual": "Room Change",
+      "text": "AIE323 venue change for tomorrow: Hall 6."
+    },
+    {
+      "id": "audit-11",
+      "expected": "Room Change",
+      "actual": "Room Change",
+      "text": "The new room for CSE251 is Room 44."
+    },
+    {
+      "id": "audit-12",
+      "expected": "Room Change",
+      "actual": "Room Change",
+      "text": "CSE271 has moved to Lab 6 for 25 May 2027."
+    },
+    {
+      "id": "audit-13",
+      "expected": "Registration",
+      "actual": "Registration",
+      "text": "Summer enrollment opens on 24 May 2027."
+    },
+    {
+      "id": "audit-14",
+      "expected": "Registration",
+      "actual": "Room Change",
+      "text": "Course registration closes tomorrow at noon."
+    },
+    {
+      "id": "audit-15",
+      "expected": "Registration",
+      "actual": "Registration",
+      "text": "Please contact the registrar for enrollment assistance."
+    },
+    {
+      "id": "audit-16",
+      "expected": "General",
+      "actual": "Room Change",
+      "text": "The library now offers additional digital resources."
+    },
+    {
+      "id": "audit-17",
+      "expected": "General",
+      "actual": "Room Change",
+      "text": "Keep your campus ID visible while using the shuttle."
+    },
+    {
+      "id": "audit-18",
+      "expected": "General",
+      "actual": "Room Change",
+      "text": "AIE241 reading materials are available on the portal."
+    }
+  ]
+}

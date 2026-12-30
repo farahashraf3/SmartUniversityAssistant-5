@@ -1,0 +1,23 @@
+{
+  "dataset": "discussion_holdout.json",
+  "sha256": "b5fab54987ff202307302d8c628e61f06e15c34a61d43e0021a352e4fa0c0a02",
+  "frozen_at_utc": "2026-12-25T22:27:58.673584+00:00",
+  "provenance": "AI-assisted authored synthetic test cases, gold labels assigned before first inference; no changes to application after observing results. Not independently student-annotated or real university data.",
+  "code_hashes": {
+    "storage.py": "ef6d5931efd48983c97c000f4c673f0e08ccb5e9c11e72d77c72363eb4d2a0f7",
+    "temporal.py": "73f10a9bc4b9a9190fba542513f60cec1f213c8a067782d73138e7717e71dbb0",
+    "semantic.py": "ffb26f89973722bd37e5880f4582a6bbd9e84c52fe560f9aa2fa2d25afbfb8ce",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "classification.py": "d6ee295b493c4303f380c205b7df6c56f11543bdbb7c7256a6f6e3d052ebb729",
+    "preprocessing.py": "e5b3008d4c1a95535737ebba1912837641787a098527e3aa92ee74c2dcf39e5d",
+    "evaluate.py": "7ed2113c94380fd84de8b3c509d14cb3dd73f2f15060bdc015e311de77d2fa17",
+    "pipeline.py": "d0023645fedf8d68db5e351e6c9d01c2c2fd4896d7b545f528166603c6966f4b",
+    "extraction.py": "bd35529a47d979cc36a58e59bf3a208523b2ad56c321ecc9cce5438f8e8fb1b2",
+    "sis.py": "3640d0d06af18ee523e051981c27df40d87fd4a86475b350e8efd5c5fdc372d7",
+    "main.py": "a3707c8ed624bc1e89a8756867d93d3a97eefc025c7074cdd3d2484ed06d9bd5",
+    "config.py": "d9b5f11689bb0f713802b7afc0f2e58d781f997109474e00e5189054b30be2af"
+  },
+  "train_sha256": "b3b7354d6be28d2c56a4929bce5455b53d552adf7732b2de0dfd506a20b8a831",
+  "original_holdout_sha256": "d3fbffcc36d59d0c09f3872b38792c776c14f83abc75edba40f5296b815e7e38",
+  "protocol": "Fixed 18 single-event classification cases + 2 multi-event cases, 22 event records; same field scoring as app.evaluate; LR ngram (1,2) vs same LR settings unigram (1,1), and majority baseline (ties: alphabetical). No tuning after results."
+}

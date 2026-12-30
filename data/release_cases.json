@@ -1,0 +1,12 @@
+[
+["The AIE323 seminar starts tomorrow at 11 am in Room 23.", "Lecture", "2027-04-06","11:00","Room 23"],
+["CSE261 midterm on 8 April 2027 at 10 am in Hall 2.", "Exam","2027-04-08","10:00","Hall 2"],
+["AIE241 tutorial next Wednesday at noon in Lab 9.", "Lecture","2027-04-07","12:00","Lab 9"],
+["CSE271 quiz on 19 April 2027 at 3 pm in Hall 3.","Exam","2027-04-19","15:00","Hall 3"],
+["CSE251 workshop tomorrow at 1 pm in Room 17.","Lecture","2027-04-06","13:00","Room 17"],
+["The CSE281 lecture on 8 April 2027 is canceled.","Cancelled",null,null,null],
+["AIE323 project due tomorrow at 4 pm.","Assignment","2027-04-06","16:00",null],
+["CSE261 lecture on 20 April 2027 from 09:30 to 11:30 in Room 41.","Lecture","2027-04-20","09:30","Room 41"],
+["The AIE241 exam is not cancelled. It starts tomorrow at 10 am.","Exam","2027-04-06","10:00",null],
+["CSE281 homework due on 21 April 2027 at 6 pm.","Assignment","2027-04-21","18:00",null]
+]

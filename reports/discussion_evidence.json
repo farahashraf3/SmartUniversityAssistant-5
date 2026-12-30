@@ -1,0 +1,3695 @@
+{
+  "generated_at": "2026-12-26T21:54:50.329108+00:00",
+  "freeze": {
+    "dataset": "discussion_holdout.json",
+    "sha256": "b5fab54987ff202307302d8c628e61f06e15c34a61d43e0021a352e4fa0c0a02",
+    "frozen_at_utc": "2026-12-25T22:27:58.673584+00:00",
+    "provenance": "AI-assisted authored synthetic test cases, gold labels assigned before first inference; no changes to application after observing results. Not independently student-annotated or real university data.",
+    "code_hashes": {
+      "storage.py": "ef6d5931efd48983c97c000f4c673f0e08ccb5e9c11e72d77c72363eb4d2a0f7",
+      "temporal.py": "73f10a9bc4b9a9190fba542513f60cec1f213c8a067782d73138e7717e71dbb0",
+      "semantic.py": "ffb26f89973722bd37e5880f4582a6bbd9e84c52fe560f9aa2fa2d25afbfb8ce",
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification.py": "d6ee295b493c4303f380c205b7df6c56f11543bdbb7c7256a6f6e3d052ebb729",
+      "preprocessing.py": "e5b3008d4c1a95535737ebba1912837641787a098527e3aa92ee74c2dcf39e5d",
+      "evaluate.py": "7ed2113c94380fd84de8b3c509d14cb3dd73f2f15060bdc015e311de77d2fa17",
+      "pipeline.py": "d0023645fedf8d68db5e351e6c9d01c2c2fd4896d7b545f528166603c6966f4b",
+      "extraction.py": "bd35529a47d979cc36a58e59bf3a208523b2ad56c321ecc9cce5438f8e8fb1b2",
+      "sis.py": "3640d0d06af18ee523e051981c27df40d87fd4a86475b350e8efd5c5fdc372d7",
+      "main.py": "a3707c8ed624bc1e89a8756867d93d3a97eefc025c7074cdd3d2484ed06d9bd5",
+      "config.py": "d9b5f11689bb0f713802b7afc0f2e58d781f997109474e00e5189054b30be2af"
+    },
+    "train_sha256": "b3b7354d6be28d2c56a4929bce5455b53d552adf7732b2de0dfd506a20b8a831",
+    "original_holdout_sha256": "d3fbffcc36d59d0c09f3872b38792c776c14f83abc75edba40f5296b815e7e38",
+    "protocol": "Fixed 18 single-event classification cases + 2 multi-event cases, 22 event records; same field scoring as app.evaluate; LR ngram (1,2) vs same LR settings unigram (1,1), and majority baseline (ties: alphabetical). No tuning after results."
+  },
+  "train_distribution": {
+    "Exam": 15,
+    "Assignment": 15,
+    "Lecture": 15,
+    "Room Change": 15,
+    "Registration": 15,
+    "General": 15
+  },
+  "challenge_distribution": {
+    "Exam": 3,
+    "Assignment": 3,
+    "Lecture": 3,
+    "Room Change": 3,
+    "Registration": 3,
+    "General": 3
+  },
+  "real_university_examples": 0,
+  "challenge_announcements": 20,
+  "challenge_events": 22,
+  "audit_train_vs_development": {
+    "exact_normalized_matches": 0,
+    "near_duplicate_threshold": 0.8,
+    "near_duplicates": 0,
+    "highest_similarity": 0.4287,
+    "nearest_pairs": [
+      {
+        "test_id": "test-001",
+        "reference_id": "train-003",
+        "cosine": 0.1867
+      },
+      {
+        "test_id": "test-002",
+        "reference_id": "train-012",
+        "cosine": 0.2572
+      },
+      {
+        "test_id": "test-003",
+        "reference_id": "train-001",
+        "cosine": 0.1668
+      },
+      {
+        "test_id": "test-004",
+        "reference_id": "train-021",
+        "cosine": 0.4287
+      },
+      {
+        "test_id": "test-005",
+        "reference_id": "train-023",
+        "cosine": 0.2831
+      },
+      {
+        "test_id": "test-006",
+        "reference_id": "train-017",
+        "cosine": 0.1677
+      },
+      {
+        "test_id": "test-007",
+        "reference_id": "train-032",
+        "cosine": 0.2542
+      },
+      {
+        "test_id": "test-008",
+        "reference_id": "train-061",
+        "cosine": 0.2614
+      },
+      {
+        "test_id": "test-009",
+        "reference_id": "train-003",
+        "cosine": 0.26
+      },
+      {
+        "test_id": "test-010",
+        "reference_id": "train-047",
+        "cosine": 0.3579
+      },
+      {
+        "test_id": "test-011",
+        "reference_id": "train-050",
+        "cosine": 0.3456
+      },
+      {
+        "test_id": "test-012",
+        "reference_id": "train-060",
+        "cosine": 0.3885
+      },
+      {
+        "test_id": "test-013",
+        "reference_id": "train-061",
+        "cosine": 0.2557
+      },
+      {
+        "test_id": "test-014",
+        "reference_id": "train-017",
+        "cosine": 0.2567
+      },
+      {
+        "test_id": "test-015",
+        "reference_id": "train-063",
+        "cosine": 0.4099
+      },
+      {
+        "test_id": "test-016",
+        "reference_id": "train-077",
+        "cosine": 0.2665
+      },
+      {
+        "test_id": "test-017",
+        "reference_id": "train-084",
+        "cosine": 0.3318
+      },
+      {
+        "test_id": "test-018",
+        "reference_id": "train-084",
+        "cosine": 0.344
+      },
+      {
+        "test_id": "test-019",
+        "reference_id": "train-008",
+        "cosine": 0.1435
+      },
+      {
+        "test_id": "test-020",
+        "reference_id": "train-041",
+        "cosine": 0.2086
+      }
+    ]
+  },
+  "audit_train_vs_challenge": {
+    "exact_normalized_matches": 0,
+    "near_duplicate_threshold": 0.8,
+    "near_duplicates": 0,
+    "highest_similarity": 0.3895,
+    "nearest_pairs": [
+      {
+        "test_id": "fresh-01",
+        "reference_id": "train-004",
+        "cosine": 0.1214
+      },
+      {
+        "test_id": "fresh-02",
+        "reference_id": "train-005",
+        "cosine": 0.2326
+      },
+      {
+        "test_id": "fresh-03",
+        "reference_id": "train-003",
+        "cosine": 0.2151
+      },
+      {
+        "test_id": "fresh-04",
+        "reference_id": "train-023",
+        "cosine": 0.2246
+      },
+      {
+        "test_id": "fresh-05",
+        "reference_id": "train-019",
+        "cosine": 0.169
+      },
+      {
+        "test_id": "fresh-06",
+        "reference_id": "train-020",
+        "cosine": 0.3257
+      },
+      {
+        "test_id": "fresh-07",
+        "reference_id": "train-038",
+        "cosine": 0.2022
+      },
+      {
+        "test_id": "fresh-08",
+        "reference_id": "train-041",
+        "cosine": 0.2934
+      },
+      {
+        "test_id": "fresh-09",
+        "reference_id": "train-059",
+        "cosine": 0.1625
+      },
+      {
+        "test_id": "fresh-10",
+        "reference_id": "train-057",
+        "cosine": 0.2995
+      },
+      {
+        "test_id": "fresh-11",
+        "reference_id": "train-052",
+        "cosine": 0.2802
+      },
+      {
+        "test_id": "fresh-12",
+        "reference_id": "train-048",
+        "cosine": 0.1977
+      },
+      {
+        "test_id": "fresh-13",
+        "reference_id": "train-062",
+        "cosine": 0.1629
+      },
+      {
+        "test_id": "fresh-14",
+        "reference_id": "train-065",
+        "cosine": 0.3895
+      },
+      {
+        "test_id": "fresh-15",
+        "reference_id": "train-070",
+        "cosine": 0.2414
+      },
+      {
+        "test_id": "fresh-16",
+        "reference_id": "train-088",
+        "cosine": 0.2829
+      },
+      {
+        "test_id": "fresh-17",
+        "reference_id": "train-084",
+        "cosine": 0.3534
+      },
+      {
+        "test_id": "fresh-18",
+        "reference_id": "train-076",
+        "cosine": 0.3524
+      },
+      {
+        "test_id": "fresh-19",
+        "reference_id": "train-032",
+        "cosine": 0.2209
+      },
+      {
+        "test_id": "fresh-20",
+        "reference_id": "train-038",
+        "cosine": 0.2832
+      }
+    ]
+  },
+  "audit_development_vs_challenge": {
+    "exact_normalized_matches": 0,
+    "near_duplicate_threshold": 0.8,
+    "near_duplicates": 0,
+    "highest_similarity": 0.3437,
+    "nearest_pairs": [
+      {
+        "test_id": "fresh-01",
+        "reference_id": "test-003",
+        "cosine": 0.2141
+      },
+      {
+        "test_id": "fresh-02",
+        "reference_id": "test-008",
+        "cosine": 0.1007
+      },
+      {
+        "test_id": "fresh-03",
+        "reference_id": "test-002",
+        "cosine": 0.1402
+      },
+      {
+        "test_id": "fresh-04",
+        "reference_id": "test-005",
+        "cosine": 0.1859
+      },
+      {
+        "test_id": "fresh-05",
+        "reference_id": "test-006",
+        "cosine": 0.1887
+      },
+      {
+        "test_id": "fresh-06",
+        "reference_id": "test-006",
+        "cosine": 0.2353
+      },
+      {
+        "test_id": "fresh-07",
+        "reference_id": "test-020",
+        "cosine": 0.198
+      },
+      {
+        "test_id": "fresh-08",
+        "reference_id": "test-001",
+        "cosine": 0.2401
+      },
+      {
+        "test_id": "fresh-09",
+        "reference_id": "test-011",
+        "cosine": 0.2259
+      },
+      {
+        "test_id": "fresh-10",
+        "reference_id": "test-011",
+        "cosine": 0.2027
+      },
+      {
+        "test_id": "fresh-11",
+        "reference_id": "test-012",
+        "cosine": 0.2024
+      },
+      {
+        "test_id": "fresh-12",
+        "reference_id": "test-011",
+        "cosine": 0.1545
+      },
+      {
+        "test_id": "fresh-13",
+        "reference_id": "test-014",
+        "cosine": 0.1709
+      },
+      {
+        "test_id": "fresh-14",
+        "reference_id": "test-013",
+        "cosine": 0.2541
+      },
+      {
+        "test_id": "fresh-15",
+        "reference_id": "test-013",
+        "cosine": 0.3437
+      },
+      {
+        "test_id": "fresh-16",
+        "reference_id": "test-016",
+        "cosine": 0.2252
+      },
+      {
+        "test_id": "fresh-17",
+        "reference_id": "test-018",
+        "cosine": 0.2188
+      },
+      {
+        "test_id": "fresh-18",
+        "reference_id": "test-018",
+        "cosine": 0.1102
+      },
+      {
+        "test_id": "fresh-19",
+        "reference_id": "test-020",
+        "cosine": 0.3124
+      },
+      {
+        "test_id": "fresh-20",
+        "reference_id": "test-020",
+        "cosine": 0.168
+      }
+    ]
+  },
+  "classification": {
+    "majority": {
+      "accuracy": 0.16666666666666666,
+      "macro_f1": 0.047619047619047616,
+      "correct": 3,
+      "per_class": {
+        "Exam": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "Assignment": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "f1-score": 0.2857142857142857,
+          "support": 3.0
+        },
+        "Lecture": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "Room Change": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "Registration": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "General": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "accuracy": 0.16666666666666666,
+        "macro avg": {
+          "precision": 0.027777777777777776,
+          "recall": 0.16666666666666666,
+          "f1-score": 0.047619047619047616,
+          "support": 18.0
+        },
+        "weighted avg": {
+          "precision": 0.027777777777777776,
+          "recall": 0.16666666666666666,
+          "f1-score": 0.047619047619047616,
+          "support": 18.0
+        }
+      },
+      "predictions": [
+        {
+          "id": "fresh-01",
+          "text": "For AIE241, the invigilated written exam begins on 16 February 2027 at 9:30 am in Hall 7.",
+          "expected": "Exam",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-02",
+          "text": "The CSE281 assessment is a closed-book quiz at 2 pm on 18 February 2027 in Lab 8.",
+          "expected": "Exam",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-03",
+          "text": "AIE323 students will sit their midterm next Thursday at 11 am. The venue is Room F203.",
+          "expected": "Exam",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-04",
+          "text": "Upload the CSE271 project prototype before 20 February 2027 at 5 pm.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "fresh-05",
+          "text": "Your Operating System coursework is due on 19 February 2027 at 8 pm. Submit a PDF.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "fresh-06",
+          "text": "The AIE241 assignment must be submitted by tomorrow at 6 pm. Include the source code.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "fresh-07",
+          "text": "CSE261 has a revision seminar on 15 February 2027 at 1 pm in Room T105.",
+          "expected": "Lecture",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-08",
+          "text": "For Image Processing, a practical tutorial is scheduled on 17 February 2027 at 10 am in Lab 5.",
+          "expected": "Lecture",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-09",
+          "text": "Join the AIE323 workshop tomorrow at 4 pm in Hall 8.",
+          "expected": "Lecture",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-10",
+          "text": "The CSE261 class venue has changed. It will be held in Room K202 on 16 February 2027 at 3 pm.",
+          "expected": "Room Change",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-11",
+          "text": "The AIE241 session has been relocated to Hall 9; the meeting is on 18 February 2027 at 8 am.",
+          "expected": "Room Change",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-12",
+          "text": "CSE251 will use a new room, Room G104, for the class on 22 February 2027 at 12 pm.",
+          "expected": "Room Change",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-13",
+          "text": "Enrollment for CSE281 closes on 21 February 2027 at 4 pm; reserve your lab section before closing.",
+          "expected": "Registration",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-14",
+          "text": "The add/drop period for Web Programming opens on 16 February 2027 at 9 am.",
+          "expected": "Registration",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-15",
+          "text": "Students can confirm their course registration for AIE323 by 23 February 2027 at noon.",
+          "expected": "Registration",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-16",
+          "text": "The academic office has published a revised guide to campus Wi-Fi access.",
+          "expected": "General",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-17",
+          "text": "Parking permits are available at the student services desk. This message is not an exam notice.",
+          "expected": "General",
+          "actual": "Assignment",
+          "correct": false
+        },
+        {
+          "id": "fresh-18",
+          "text": "The library has updated its borrowing policy; there is no submission required.",
+          "expected": "General",
+          "actual": "Assignment",
+          "correct": false
+        }
+      ]
+    },
+    "unigram_lr": {
+      "accuracy": 0.9444444444444444,
+      "macro_f1": 0.942857142857143,
+      "correct": 17,
+      "per_class": {
+        "Exam": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 3.0
+        },
+        "Assignment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Lecture": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "Room Change": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Registration": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "General": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "accuracy": 0.9444444444444444,
+        "macro avg": {
+          "precision": 0.9583333333333334,
+          "recall": 0.9444444444444443,
+          "f1-score": 0.942857142857143,
+          "support": 18.0
+        },
+        "weighted avg": {
+          "precision": 0.9583333333333334,
+          "recall": 0.9444444444444444,
+          "f1-score": 0.9428571428571428,
+          "support": 18.0
+        }
+      },
+      "predictions": [
+        {
+          "id": "fresh-01",
+          "text": "For AIE241, the invigilated written exam begins on 16 February 2027 at 9:30 am in Hall 7.",
+          "expected": "Exam",
+          "actual": "Exam",
+          "correct": true
+        },
+        {
+          "id": "fresh-02",
+          "text": "The CSE281 assessment is a closed-book quiz at 2 pm on 18 February 2027 in Lab 8.",
+          "expected": "Exam",
+          "actual": "Exam",
+          "correct": true
+        },
+        {
+          "id": "fresh-03",
+          "text": "AIE323 students will sit their midterm next Thursday at 11 am. The venue is Room F203.",
+          "expected": "Exam",
+          "actual": "Exam",
+          "correct": true
+        },
+        {
+          "id": "fresh-04",
+          "text": "Upload the CSE271 project prototype before 20 February 2027 at 5 pm.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "fresh-05",
+          "text": "Your Operating System coursework is due on 19 February 2027 at 8 pm. Submit a PDF.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "fresh-06",
+          "text": "The AIE241 assignment must be submitted by tomorrow at 6 pm. Include the source code.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "fresh-07",
+          "text": "CSE261 has a revision seminar on 15 February 2027 at 1 pm in Room T105.",
+          "expected": "Lecture",
+          "actual": "Lecture",
+          "correct": true
+        },
+        {
+          "id": "fresh-08",
+          "text": "For Image Processing, a practical tutorial is scheduled on 17 February 2027 at 10 am in Lab 5.",
+          "expected": "Lecture",
+          "actual": "Exam",
+          "correct": false
+        },
+        {
+          "id": "fresh-09",
+          "text": "Join the AIE323 workshop tomorrow at 4 pm in Hall 8.",
+          "expected": "Lecture",
+          "actual": "Lecture",
+          "correct": true
+        },
+        {
+          "id": "fresh-10",
+          "text": "The CSE261 class venue has changed. It will be held in Room K202 on 16 February 2027 at 3 pm.",
+          "expected": "Room Change",
+          "actual": "Room Change",
+          "correct": true
+        },
+        {
+          "id": "fresh-11",
+          "text": "The AIE241 session has been relocated to Hall 9; the meeting is on 18 February 2027 at 8 am.",
+          "expected": "Room Change",
+          "actual": "Room Change",
+          "correct": true
+        },
+        {
+          "id": "fresh-12",
+          "text": "CSE251 will use a new room, Room G104, for the class on 22 February 2027 at 12 pm.",
+          "expected": "Room Change",
+          "actual": "Room Change",
+          "correct": true
+        },
+        {
+          "id": "fresh-13",
+          "text": "Enrollment for CSE281 closes on 21 February 2027 at 4 pm; reserve your lab section before closing.",
+          "expected": "Registration",
+          "actual": "Registration",
+          "correct": true
+        },
+        {
+          "id": "fresh-14",
+          "text": "The add/drop period for Web Programming opens on 16 February 2027 at 9 am.",
+          "expected": "Registration",
+          "actual": "Registration",
+          "correct": true
+        },
+        {
+          "id": "fresh-15",
+          "text": "Students can confirm their course registration for AIE323 by 23 February 2027 at noon.",
+          "expected": "Registration",
+          "actual": "Registration",
+          "correct": true
+        },
+        {
+          "id": "fresh-16",
+          "text": "The academic office has published a revised guide to campus Wi-Fi access.",
+          "expected": "General",
+          "actual": "General",
+          "correct": true
+        },
+        {
+          "id": "fresh-17",
+          "text": "Parking permits are available at the student services desk. This message is not an exam notice.",
+          "expected": "General",
+          "actual": "General",
+          "correct": true
+        },
+        {
+          "id": "fresh-18",
+          "text": "The library has updated its borrowing policy; there is no submission required.",
+          "expected": "General",
+          "actual": "General",
+          "correct": true
+        }
+      ]
+    },
+    "unigram_bigram_lr": {
+      "accuracy": 0.9444444444444444,
+      "macro_f1": 0.942857142857143,
+      "correct": 17,
+      "per_class": {
+        "Exam": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 3.0
+        },
+        "Assignment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Lecture": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "Room Change": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "Registration": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "General": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "accuracy": 0.9444444444444444,
+        "macro avg": {
+          "precision": 0.9583333333333334,
+          "recall": 0.9444444444444443,
+          "f1-score": 0.942857142857143,
+          "support": 18.0
+        },
+        "weighted avg": {
+          "precision": 0.9583333333333334,
+          "recall": 0.9444444444444444,
+          "f1-score": 0.9428571428571428,
+          "support": 18.0
+        }
+      },
+      "predictions": [
+        {
+          "id": "fresh-01",
+          "text": "For AIE241, the invigilated written exam begins on 16 February 2027 at 9:30 am in Hall 7.",
+          "expected": "Exam",
+          "actual": "Exam",
+          "correct": true
+        },
+        {
+          "id": "fresh-02",
+          "text": "The CSE281 assessment is a closed-book quiz at 2 pm on 18 February 2027 in Lab 8.",
+          "expected": "Exam",
+          "actual": "Exam",
+          "correct": true
+        },
+        {
+          "id": "fresh-03",
+          "text": "AIE323 students will sit their midterm next Thursday at 11 am. The venue is Room F203.",
+          "expected": "Exam",
+          "actual": "Exam",
+          "correct": true
+        },
+        {
+          "id": "fresh-04",
+          "text": "Upload the CSE271 project prototype before 20 February 2027 at 5 pm.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "fresh-05",
+          "text": "Your Operating System coursework is due on 19 February 2027 at 8 pm. Submit a PDF.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "fresh-06",
+          "text": "The AIE241 assignment must be submitted by tomorrow at 6 pm. Include the source code.",
+          "expected": "Assignment",
+          "actual": "Assignment",
+          "correct": true
+        },
+        {
+          "id": "fresh-07",
+          "text": "CSE261 has a revision seminar on 15 February 2027 at 1 pm in Room T105.",
+          "expected": "Lecture",
+          "actual": "Lecture",
+          "correct": true
+        },
+        {
+          "id": "fresh-08",
+          "text": "For Image Processing, a practical tutorial is scheduled on 17 February 2027 at 10 am in Lab 5.",
+          "expected": "Lecture",
+          "actual": "Exam",
+          "correct": false
+        },
+        {
+          "id": "fresh-09",
+          "text": "Join the AIE323 workshop tomorrow at 4 pm in Hall 8.",
+          "expected": "Lecture",
+          "actual": "Lecture",
+          "correct": true
+        },
+        {
+          "id": "fresh-10",
+          "text": "The CSE261 class venue has changed. It will be held in Room K202 on 16 February 2027 at 3 pm.",
+          "expected": "Room Change",
+          "actual": "Room Change",
+          "correct": true
+        },
+        {
+          "id": "fresh-11",
+          "text": "The AIE241 session has been relocated to Hall 9; the meeting is on 18 February 2027 at 8 am.",
+          "expected": "Room Change",
+          "actual": "Room Change",
+          "correct": true
+        },
+        {
+          "id": "fresh-12",
+          "text": "CSE251 will use a new room, Room G104, for the class on 22 February 2027 at 12 pm.",
+          "expected": "Room Change",
+          "actual": "Room Change",
+          "correct": true
+        },
+        {
+          "id": "fresh-13",
+          "text": "Enrollment for CSE281 closes on 21 February 2027 at 4 pm; reserve your lab section before closing.",
+          "expected": "Registration",
+          "actual": "Registration",
+          "correct": true
+        },
+        {
+          "id": "fresh-14",
+          "text": "The add/drop period for Web Programming opens on 16 February 2027 at 9 am.",
+          "expected": "Registration",
+          "actual": "Registration",
+          "correct": true
+        },
+        {
+          "id": "fresh-15",
+          "text": "Students can confirm their course registration for AIE323 by 23 February 2027 at noon.",
+          "expected": "Registration",
+          "actual": "Registration",
+          "correct": true
+        },
+        {
+          "id": "fresh-16",
+          "text": "The academic office has published a revised guide to campus Wi-Fi access.",
+          "expected": "General",
+          "actual": "General",
+          "correct": true
+        },
+        {
+          "id": "fresh-17",
+          "text": "Parking permits are available at the student services desk. This message is not an exam notice.",
+          "expected": "General",
+          "actual": "General",
+          "correct": true
+        },
+        {
+          "id": "fresh-18",
+          "text": "The library has updated its borrowing policy; there is no submission required.",
+          "expected": "General",
+          "actual": "General",
+          "correct": true
+        }
+      ]
+    }
+  },
+  "majority_tie_label": "Assignment",
+  "extraction": {
+    "rules": {
+      "metrics": {
+        "course_code": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 16,
+          "fp": 0,
+          "fn": 0
+        },
+        "course_name": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_type": {
+          "precision": 0.8636,
+          "recall": 0.8636,
+          "f1": 0.8636,
+          "tp": 19,
+          "fp": 3,
+          "fn": 3
+        },
+        "event_date_normalized": {
+          "precision": 1.0,
+          "recall": 0.9231,
+          "f1": 0.96,
+          "tp": 12,
+          "fp": 0,
+          "fn": 1
+        },
+        "event_time": {
+          "precision": 1.0,
+          "recall": 0.9231,
+          "f1": 0.96,
+          "tp": 12,
+          "fp": 0,
+          "fn": 1
+        },
+        "location": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 12,
+          "fp": 0,
+          "fn": 0
+        },
+        "deadline_normalized": {
+          "precision": 0.875,
+          "recall": 1.0,
+          "f1": 0.9333,
+          "tp": 7,
+          "fp": 1,
+          "fn": 0
+        },
+        "deadline_time": {
+          "precision": 0.8571,
+          "recall": 1.0,
+          "f1": 0.9231,
+          "tp": 6,
+          "fp": 1,
+          "fn": 0
+        }
+      },
+      "micro": {
+        "precision": 0.9457,
+        "recall": 0.9457,
+        "f1": 0.9457,
+        "tp": 87,
+        "fp": 5,
+        "fn": 5
+      },
+      "errors": [
+        {
+          "id": "fresh-02",
+          "field": "event_date_normalized",
+          "expected": [
+            "2027-02-18"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "field": "event_time",
+          "expected": [
+            "14:00"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "field": "deadline_normalized",
+          "expected": [
+            null
+          ],
+          "actual": [
+            "2027-02-18"
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "field": "deadline_time",
+          "expected": [
+            null
+          ],
+          "actual": [
+            "14:00"
+          ]
+        },
+        {
+          "id": "fresh-10",
+          "field": "event_type",
+          "expected": [
+            "Room Change"
+          ],
+          "actual": [
+            "Lecture"
+          ]
+        },
+        {
+          "id": "fresh-17",
+          "field": "event_type",
+          "expected": [
+            "General"
+          ],
+          "actual": [
+            "Exam"
+          ]
+        },
+        {
+          "id": "fresh-18",
+          "field": "event_type",
+          "expected": [
+            "General"
+          ],
+          "actual": [
+            "Assignment"
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "id": "fresh-01",
+          "expected": [
+            {
+              "event_type": "Exam",
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_date_normalized": "2027-02-16",
+              "event_time": "09:30",
+              "location": "Hall 7",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-02-16",
+              "event_time": "09:30",
+              "location": "Hall 7",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "expected": [
+            {
+              "event_type": "Exam",
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_date_normalized": "2027-02-18",
+              "event_time": "14:00",
+              "location": "Lab 8",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": "Lab 8",
+              "deadline_normalized": "2027-02-18",
+              "deadline_time": "14:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-03",
+          "expected": [
+            {
+              "event_type": "Exam",
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_date_normalized": "2027-02-11",
+              "event_time": "11:00",
+              "location": "Room F203",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-02-11",
+              "event_time": "11:00",
+              "location": "Room F203",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-04",
+          "expected": [
+            {
+              "event_type": "Assignment",
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-20",
+              "deadline_time": "17:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-20",
+              "deadline_time": "17:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-05",
+          "expected": [
+            {
+              "event_type": "Assignment",
+              "course_code": null,
+              "course_name": "Operating System",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-19",
+              "deadline_time": "20:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": "Operating System",
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-19",
+              "deadline_time": "20:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-06",
+          "expected": [
+            {
+              "event_type": "Assignment",
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-09",
+              "deadline_time": "18:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-09",
+              "deadline_time": "18:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-07",
+          "expected": [
+            {
+              "event_type": "Lecture",
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_date_normalized": "2027-02-15",
+              "event_time": "13:00",
+              "location": "Room T105",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-15",
+              "event_time": "13:00",
+              "location": "Room T105",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-08",
+          "expected": [
+            {
+              "event_type": "Lecture",
+              "course_code": null,
+              "course_name": "Image Processing",
+              "event_date_normalized": "2027-02-17",
+              "event_time": "10:00",
+              "location": "Lab 5",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": "Image Processing",
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-17",
+              "event_time": "10:00",
+              "location": "Lab 5",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-09",
+          "expected": [
+            {
+              "event_type": "Lecture",
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_date_normalized": "2027-02-09",
+              "event_time": "16:00",
+              "location": "Hall 8",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-09",
+              "event_time": "16:00",
+              "location": "Hall 8",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-10",
+          "expected": [
+            {
+              "event_type": "Room Change",
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_date_normalized": "2027-02-16",
+              "event_time": "15:00",
+              "location": "Room K202",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-16",
+              "event_time": "15:00",
+              "location": "Room K202",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-11",
+          "expected": [
+            {
+              "event_type": "Room Change",
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_date_normalized": "2027-02-18",
+              "event_time": "08:00",
+              "location": "Hall 9",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-02-18",
+              "event_time": "08:00",
+              "location": "Hall 9",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-12",
+          "expected": [
+            {
+              "event_type": "Room Change",
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_date_normalized": "2027-02-22",
+              "event_time": "12:00",
+              "location": "Room G104",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-02-22",
+              "event_time": "12:00",
+              "location": "Room G104",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-13",
+          "expected": [
+            {
+              "event_type": "Registration",
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-21",
+              "deadline_time": "16:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-21",
+              "deadline_time": "16:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-14",
+          "expected": [
+            {
+              "event_type": "Registration",
+              "course_code": null,
+              "course_name": "Web Programming",
+              "event_date_normalized": "2027-02-16",
+              "event_time": "09:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": "Web Programming",
+              "event_type": "Registration",
+              "event_date_normalized": "2027-02-16",
+              "event_time": "09:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-15",
+          "expected": [
+            {
+              "event_type": "Registration",
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-23",
+              "deadline_time": "12:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-23",
+              "deadline_time": "12:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-16",
+          "expected": [
+            {
+              "event_type": "General",
+              "course_code": null,
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-17",
+          "expected": [
+            {
+              "event_type": "General",
+              "course_code": null,
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-18",
+          "expected": [
+            {
+              "event_type": "General",
+              "course_code": null,
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-19",
+          "expected": [
+            {
+              "event_type": "Exam",
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_date_normalized": "2027-02-24",
+              "event_time": "10:00",
+              "location": "Room Q101",
+              "deadline_normalized": "2027-02-23",
+              "deadline_time": "17:00"
+            },
+            {
+              "event_type": "Lecture",
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_date_normalized": "2027-02-25",
+              "event_time": "13:00",
+              "location": "Lab 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-02-24",
+              "event_time": "10:00",
+              "location": "Room Q101",
+              "deadline_normalized": "2027-02-23",
+              "deadline_time": "17:00"
+            },
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-25",
+              "event_time": "13:00",
+              "location": "Lab 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-20",
+          "expected": [
+            {
+              "event_type": "Assignment",
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-12",
+              "deadline_time": null
+            },
+            {
+              "event_type": "Lecture",
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_date_normalized": "2027-02-25",
+              "event_time": "10:00",
+              "location": "Hall 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-12",
+              "deadline_time": null
+            },
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-25",
+              "event_time": "10:00",
+              "location": "Hall 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        }
+      ]
+    },
+    "model": {
+      "metrics": {
+        "course_code": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 16
+        },
+        "course_name": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "event_type": {
+          "precision": 0.9091,
+          "recall": 0.9091,
+          "f1": 0.9091,
+          "tp": 20,
+          "fp": 2,
+          "fn": 2
+        },
+        "event_date_normalized": {
+          "precision": 1.0,
+          "recall": 0.7692,
+          "f1": 0.8696,
+          "tp": 10,
+          "fp": 0,
+          "fn": 3
+        },
+        "event_time": {
+          "precision": 1.0,
+          "recall": 0.9231,
+          "f1": 0.96,
+          "tp": 12,
+          "fp": 0,
+          "fn": 1
+        },
+        "location": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12
+        },
+        "deadline_normalized": {
+          "precision": 0.875,
+          "recall": 1.0,
+          "f1": 0.9333,
+          "tp": 7,
+          "fp": 1,
+          "fn": 0
+        },
+        "deadline_time": {
+          "precision": 0.8571,
+          "recall": 1.0,
+          "f1": 0.9231,
+          "tp": 6,
+          "fp": 1,
+          "fn": 0
+        }
+      },
+      "micro": {
+        "precision": 0.9322,
+        "recall": 0.5978,
+        "f1": 0.7285,
+        "tp": 55,
+        "fp": 4,
+        "fn": 37
+      },
+      "errors": [
+        {
+          "id": "fresh-01",
+          "field": "course_code",
+          "expected": [
+            "AIE241"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-01",
+          "field": "location",
+          "expected": [
+            "Hall 7"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "field": "course_code",
+          "expected": [
+            "CSE281"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "field": "event_date_normalized",
+          "expected": [
+            "2027-02-18"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "field": "event_time",
+          "expected": [
+            "14:00"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "field": "location",
+          "expected": [
+            "Lab 8"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "field": "deadline_normalized",
+          "expected": [
+            null
+          ],
+          "actual": [
+            "2027-02-18"
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "field": "deadline_time",
+          "expected": [
+            null
+          ],
+          "actual": [
+            "14:00"
+          ]
+        },
+        {
+          "id": "fresh-03",
+          "field": "course_code",
+          "expected": [
+            "AIE323"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-03",
+          "field": "location",
+          "expected": [
+            "Room F203"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-04",
+          "field": "course_code",
+          "expected": [
+            "CSE271"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-05",
+          "field": "course_name",
+          "expected": [
+            "Operating System"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-06",
+          "field": "course_code",
+          "expected": [
+            "AIE241"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-07",
+          "field": "course_code",
+          "expected": [
+            "CSE261"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-07",
+          "field": "location",
+          "expected": [
+            "Room T105"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-08",
+          "field": "course_name",
+          "expected": [
+            "Image Processing"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-08",
+          "field": "event_type",
+          "expected": [
+            "Lecture"
+          ],
+          "actual": [
+            "Exam"
+          ]
+        },
+        {
+          "id": "fresh-08",
+          "field": "event_date_normalized",
+          "expected": [
+            "2027-02-17"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-08",
+          "field": "location",
+          "expected": [
+            "Lab 5"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-09",
+          "field": "course_code",
+          "expected": [
+            "AIE323"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-09",
+          "field": "location",
+          "expected": [
+            "Hall 8"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-10",
+          "field": "course_code",
+          "expected": [
+            "CSE261"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-10",
+          "field": "event_date_normalized",
+          "expected": [
+            "2027-02-16"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-10",
+          "field": "location",
+          "expected": [
+            "Room K202"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-11",
+          "field": "course_code",
+          "expected": [
+            "AIE241"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-11",
+          "field": "location",
+          "expected": [
+            "Hall 9"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-12",
+          "field": "course_code",
+          "expected": [
+            "CSE251"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-12",
+          "field": "location",
+          "expected": [
+            "Room G104"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-13",
+          "field": "course_code",
+          "expected": [
+            "CSE281"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-14",
+          "field": "course_name",
+          "expected": [
+            "Web Programming"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-15",
+          "field": "course_code",
+          "expected": [
+            "AIE323"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-19",
+          "field": "course_code",
+          "expected": [
+            "AIE241",
+            "CSE281"
+          ],
+          "actual": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "fresh-19",
+          "field": "event_type",
+          "expected": [
+            "Exam",
+            "Lecture"
+          ],
+          "actual": [
+            "Lecture",
+            "Lecture"
+          ]
+        },
+        {
+          "id": "fresh-19",
+          "field": "location",
+          "expected": [
+            "Room Q101",
+            "Lab 6"
+          ],
+          "actual": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "fresh-20",
+          "field": "course_code",
+          "expected": [
+            "AIE323",
+            "CSE261"
+          ],
+          "actual": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "fresh-20",
+          "field": "location",
+          "expected": [
+            null,
+            "Hall 6"
+          ],
+          "actual": [
+            null,
+            null
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "id": "fresh-01",
+          "expected": [
+            {
+              "event_type": "Exam",
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_date_normalized": "2027-02-16",
+              "event_time": "09:30",
+              "location": "Hall 7",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-02-16",
+              "event_time": "09:30",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "expected": [
+            {
+              "event_type": "Exam",
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_date_normalized": "2027-02-18",
+              "event_time": "14:00",
+              "location": "Lab 8",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-18",
+              "deadline_time": "14:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-03",
+          "expected": [
+            {
+              "event_type": "Exam",
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_date_normalized": "2027-02-11",
+              "event_time": "11:00",
+              "location": "Room F203",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-02-11",
+              "event_time": "11:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-04",
+          "expected": [
+            {
+              "event_type": "Assignment",
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-20",
+              "deadline_time": "17:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-20",
+              "deadline_time": "17:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-05",
+          "expected": [
+            {
+              "event_type": "Assignment",
+              "course_code": null,
+              "course_name": "Operating System",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-19",
+              "deadline_time": "20:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-19",
+              "deadline_time": "20:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-06",
+          "expected": [
+            {
+              "event_type": "Assignment",
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-09",
+              "deadline_time": "18:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-09",
+              "deadline_time": "18:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-07",
+          "expected": [
+            {
+              "event_type": "Lecture",
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_date_normalized": "2027-02-15",
+              "event_time": "13:00",
+              "location": "Room T105",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-15",
+              "event_time": "13:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-08",
+          "expected": [
+            {
+              "event_type": "Lecture",
+              "course_code": null,
+              "course_name": "Image Processing",
+              "event_date_normalized": "2027-02-17",
+              "event_time": "10:00",
+              "location": "Lab 5",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": null,
+              "event_time": "10:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-09",
+          "expected": [
+            {
+              "event_type": "Lecture",
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_date_normalized": "2027-02-09",
+              "event_time": "16:00",
+              "location": "Hall 8",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-09",
+              "event_time": "16:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-10",
+          "expected": [
+            {
+              "event_type": "Room Change",
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_date_normalized": "2027-02-16",
+              "event_time": "15:00",
+              "location": "Room K202",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": null,
+              "event_time": "15:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-11",
+          "expected": [
+            {
+              "event_type": "Room Change",
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_date_normalized": "2027-02-18",
+              "event_time": "08:00",
+              "location": "Hall 9",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-02-18",
+              "event_time": "08:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-12",
+          "expected": [
+            {
+              "event_type": "Room Change",
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_date_normalized": "2027-02-22",
+              "event_time": "12:00",
+              "location": "Room G104",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-02-22",
+              "event_time": "12:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-13",
+          "expected": [
+            {
+              "event_type": "Registration",
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-21",
+              "deadline_time": "16:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-21",
+              "deadline_time": "16:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-14",
+          "expected": [
+            {
+              "event_type": "Registration",
+              "course_code": null,
+              "course_name": "Web Programming",
+              "event_date_normalized": "2027-02-16",
+              "event_time": "09:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": "2027-02-16",
+              "event_time": "09:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-15",
+          "expected": [
+            {
+              "event_type": "Registration",
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-23",
+              "deadline_time": "12:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-23",
+              "deadline_time": "12:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-16",
+          "expected": [
+            {
+              "event_type": "General",
+              "course_code": null,
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-17",
+          "expected": [
+            {
+              "event_type": "General",
+              "course_code": null,
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-18",
+          "expected": [
+            {
+              "event_type": "General",
+              "course_code": null,
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-19",
+          "expected": [
+            {
+              "event_type": "Exam",
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_date_normalized": "2027-02-24",
+              "event_time": "10:00",
+              "location": "Room Q101",
+              "deadline_normalized": "2027-02-23",
+              "deadline_time": "17:00"
+            },
+            {
+              "event_type": "Lecture",
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_date_normalized": "2027-02-25",
+              "event_time": "13:00",
+              "location": "Lab 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-24",
+              "event_time": "10:00",
+              "location": null,
+              "deadline_normalized": "2027-02-23",
+              "deadline_time": "17:00"
+            },
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-25",
+              "event_time": "13:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-20",
+          "expected": [
+            {
+              "event_type": "Assignment",
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-12",
+              "deadline_time": null
+            },
+            {
+              "event_type": "Lecture",
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_date_normalized": "2027-02-25",
+              "event_time": "10:00",
+              "location": "Hall 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-12",
+              "deadline_time": null
+            },
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-25",
+              "event_time": "10:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "metrics": {
+        "course_code": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 16,
+          "fp": 0,
+          "fn": 0
+        },
+        "course_name": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "event_type": {
+          "precision": 0.9091,
+          "recall": 0.9091,
+          "f1": 0.9091,
+          "tp": 20,
+          "fp": 2,
+          "fn": 2
+        },
+        "event_date_normalized": {
+          "precision": 1.0,
+          "recall": 0.7692,
+          "f1": 0.8696,
+          "tp": 10,
+          "fp": 0,
+          "fn": 3
+        },
+        "event_time": {
+          "precision": 1.0,
+          "recall": 0.9231,
+          "f1": 0.96,
+          "tp": 12,
+          "fp": 0,
+          "fn": 1
+        },
+        "location": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 12,
+          "fp": 0,
+          "fn": 0
+        },
+        "deadline_normalized": {
+          "precision": 0.875,
+          "recall": 1.0,
+          "f1": 0.9333,
+          "tp": 7,
+          "fp": 1,
+          "fn": 0
+        },
+        "deadline_time": {
+          "precision": 0.8571,
+          "recall": 1.0,
+          "f1": 0.9231,
+          "tp": 6,
+          "fp": 1,
+          "fn": 0
+        }
+      },
+      "micro": {
+        "precision": 0.9556,
+        "recall": 0.9348,
+        "f1": 0.9451,
+        "tp": 86,
+        "fp": 4,
+        "fn": 6
+      },
+      "errors": [
+        {
+          "id": "fresh-02",
+          "field": "event_date_normalized",
+          "expected": [
+            "2027-02-18"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "field": "event_time",
+          "expected": [
+            "14:00"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "field": "deadline_normalized",
+          "expected": [
+            null
+          ],
+          "actual": [
+            "2027-02-18"
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "field": "deadline_time",
+          "expected": [
+            null
+          ],
+          "actual": [
+            "14:00"
+          ]
+        },
+        {
+          "id": "fresh-08",
+          "field": "event_type",
+          "expected": [
+            "Lecture"
+          ],
+          "actual": [
+            "Exam"
+          ]
+        },
+        {
+          "id": "fresh-08",
+          "field": "event_date_normalized",
+          "expected": [
+            "2027-02-17"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-10",
+          "field": "event_date_normalized",
+          "expected": [
+            "2027-02-16"
+          ],
+          "actual": [
+            null
+          ]
+        },
+        {
+          "id": "fresh-19",
+          "field": "event_type",
+          "expected": [
+            "Exam",
+            "Lecture"
+          ],
+          "actual": [
+            "Lecture",
+            "Lecture"
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "id": "fresh-01",
+          "expected": [
+            {
+              "event_type": "Exam",
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_date_normalized": "2027-02-16",
+              "event_time": "09:30",
+              "location": "Hall 7",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-02-16",
+              "event_time": "09:30",
+              "location": "Hall 7",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-02",
+          "expected": [
+            {
+              "event_type": "Exam",
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_date_normalized": "2027-02-18",
+              "event_time": "14:00",
+              "location": "Lab 8",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": "Lab 8",
+              "deadline_normalized": "2027-02-18",
+              "deadline_time": "14:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-03",
+          "expected": [
+            {
+              "event_type": "Exam",
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_date_normalized": "2027-02-11",
+              "event_time": "11:00",
+              "location": "Room F203",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Exam",
+              "event_date_normalized": "2027-02-11",
+              "event_time": "11:00",
+              "location": "Room F203",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-04",
+          "expected": [
+            {
+              "event_type": "Assignment",
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-20",
+              "deadline_time": "17:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE271",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-20",
+              "deadline_time": "17:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-05",
+          "expected": [
+            {
+              "event_type": "Assignment",
+              "course_code": null,
+              "course_name": "Operating System",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-19",
+              "deadline_time": "20:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": "Operating System",
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-19",
+              "deadline_time": "20:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-06",
+          "expected": [
+            {
+              "event_type": "Assignment",
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-09",
+              "deadline_time": "18:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-09",
+              "deadline_time": "18:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-07",
+          "expected": [
+            {
+              "event_type": "Lecture",
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_date_normalized": "2027-02-15",
+              "event_time": "13:00",
+              "location": "Room T105",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-15",
+              "event_time": "13:00",
+              "location": "Room T105",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-08",
+          "expected": [
+            {
+              "event_type": "Lecture",
+              "course_code": null,
+              "course_name": "Image Processing",
+              "event_date_normalized": "2027-02-17",
+              "event_time": "10:00",
+              "location": "Lab 5",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": "Image Processing",
+              "event_type": "Exam",
+              "event_date_normalized": null,
+              "event_time": "10:00",
+              "location": "Lab 5",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-09",
+          "expected": [
+            {
+              "event_type": "Lecture",
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_date_normalized": "2027-02-09",
+              "event_time": "16:00",
+              "location": "Hall 8",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-09",
+              "event_time": "16:00",
+              "location": "Hall 8",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-10",
+          "expected": [
+            {
+              "event_type": "Room Change",
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_date_normalized": "2027-02-16",
+              "event_time": "15:00",
+              "location": "Room K202",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": null,
+              "event_time": "15:00",
+              "location": "Room K202",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-11",
+          "expected": [
+            {
+              "event_type": "Room Change",
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_date_normalized": "2027-02-18",
+              "event_time": "08:00",
+              "location": "Hall 9",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-02-18",
+              "event_time": "08:00",
+              "location": "Hall 9",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-12",
+          "expected": [
+            {
+              "event_type": "Room Change",
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_date_normalized": "2027-02-22",
+              "event_time": "12:00",
+              "location": "Room G104",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE251",
+              "course_name": null,
+              "event_type": "Room Change",
+              "event_date_normalized": "2027-02-22",
+              "event_time": "12:00",
+              "location": "Room G104",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-13",
+          "expected": [
+            {
+              "event_type": "Registration",
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-21",
+              "deadline_time": "16:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-21",
+              "deadline_time": "16:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-14",
+          "expected": [
+            {
+              "event_type": "Registration",
+              "course_code": null,
+              "course_name": "Web Programming",
+              "event_date_normalized": "2027-02-16",
+              "event_time": "09:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": "Web Programming",
+              "event_type": "Registration",
+              "event_date_normalized": "2027-02-16",
+              "event_time": "09:00",
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-15",
+          "expected": [
+            {
+              "event_type": "Registration",
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-23",
+              "deadline_time": "12:00"
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Registration",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-23",
+              "deadline_time": "12:00"
+            }
+          ]
+        },
+        {
+          "id": "fresh-16",
+          "expected": [
+            {
+              "event_type": "General",
+              "course_code": null,
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-17",
+          "expected": [
+            {
+              "event_type": "General",
+              "course_code": null,
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-18",
+          "expected": [
+            {
+              "event_type": "General",
+              "course_code": null,
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": null,
+              "course_name": null,
+              "event_type": "General",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-19",
+          "expected": [
+            {
+              "event_type": "Exam",
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_date_normalized": "2027-02-24",
+              "event_time": "10:00",
+              "location": "Room Q101",
+              "deadline_normalized": "2027-02-23",
+              "deadline_time": "17:00"
+            },
+            {
+              "event_type": "Lecture",
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_date_normalized": "2027-02-25",
+              "event_time": "13:00",
+              "location": "Lab 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE241",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-24",
+              "event_time": "10:00",
+              "location": "Room Q101",
+              "deadline_normalized": "2027-02-23",
+              "deadline_time": "17:00"
+            },
+            {
+              "course_code": "CSE281",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-25",
+              "event_time": "13:00",
+              "location": "Lab 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        },
+        {
+          "id": "fresh-20",
+          "expected": [
+            {
+              "event_type": "Assignment",
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-12",
+              "deadline_time": null
+            },
+            {
+              "event_type": "Lecture",
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_date_normalized": "2027-02-25",
+              "event_time": "10:00",
+              "location": "Hall 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ],
+          "actual": [
+            {
+              "course_code": "AIE323",
+              "course_name": null,
+              "event_type": "Assignment",
+              "event_date_normalized": null,
+              "event_time": null,
+              "location": null,
+              "deadline_normalized": "2027-02-12",
+              "deadline_time": null
+            },
+            {
+              "course_code": "CSE261",
+              "course_name": null,
+              "event_type": "Lecture",
+              "event_date_normalized": "2027-02-25",
+              "event_time": "10:00",
+              "location": "Hall 6",
+              "deadline_normalized": null,
+              "deadline_time": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "example": {
+    "id": "fresh-01",
+    "text": "For AIE241, the invigilated written exam begins on 16 February 2027 at 9:30 am in Hall 7.",
+    "reference_date": "2027-02-08",
+    "expected": {
+      "event_type": "Exam",
+      "course_code": "AIE241",
+      "course_name": null,
+      "event_date_normalized": "2027-02-16",
+      "event_time": "09:30",
+      "location": "Hall 7",
+      "deadline_normalized": null,
+      "deadline_time": null
+    },
+    "tokens": [
+      {
+        "text": "For",
+        "lemma": "for",
+        "pos": "ADP",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "text": "AIE241",
+        "lemma": "aie241",
+        "pos": "PRON",
+        "start": 4,
+        "end": 10
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "start": 10,
+        "end": 11
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "start": 12,
+        "end": 15
+      },
+      {
+        "text": "invigilated",
+        "lemma": "invigilate",
+        "pos": "VERB",
+        "start": 16,
+        "end": 27
+      },
+      {
+        "text": "written",
+        "lemma": "write",
+        "pos": "VERB",
+        "start": 28,
+        "end": 35
+      },
+      {
+        "text": "exam",
+        "lemma": "exam",
+        "pos": "NOUN",
+        "start": 36,
+        "end": 40
+      },
+      {
+        "text": "begins",
+        "lemma": "begin",
+        "pos": "VERB",
+        "start": 41,
+        "end": 47
+      },
+      {
+        "text": "on",
+        "lemma": "on",
+        "pos": "ADP",
+        "start": 48,
+        "end": 50
+      },
+      {
+        "text": "16",
+        "lemma": "16",
+        "pos": "NUM",
+        "start": 51,
+        "end": 53
+      },
+      {
+        "text": "February",
+        "lemma": "February",
+        "pos": "PROPN",
+        "start": 54,
+        "end": 62
+      },
+      {
+        "text": "2027",
+        "lemma": "2027",
+        "pos": "NUM",
+        "start": 63,
+        "end": 67
+      },
+      {
+        "text": "at",
+        "lemma": "at",
+        "pos": "ADP",
+        "start": 68,
+        "end": 70
+      },
+      {
+        "text": "9:30",
+        "lemma": "9:30",
+        "pos": "NUM",
+        "start": 71,
+        "end": 75
+      },
+      {
+        "text": "am",
+        "lemma": "am",
+        "pos": "NOUN",
+        "start": 76,
+        "end": 78
+      },
+      {
+        "text": "in",
+        "lemma": "in",
+        "pos": "ADP",
+        "start": 79,
+        "end": 81
+      },
+      {
+        "text": "Hall",
+        "lemma": "Hall",
+        "pos": "PROPN",
+        "start": 82,
+        "end": 86
+      },
+      {
+        "text": "7",
+        "lemma": "7",
+        "pos": "NUM",
+        "start": 87,
+        "end": 88
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "start": 88,
+        "end": 89
+      }
+    ],
+    "normalized": "for aie241, the invigilated written exam begins on 16 february 2027 at 9:30 am in hall 7.",
+    "filtered_tokens": [
+      "aie241",
+      ",",
+      "invigilate",
+      "write",
+      "exam",
+      "begin",
+      "on",
+      "16",
+      "February",
+      "2027",
+      "at",
+      "9:30",
+      "am",
+      "Hall",
+      "7",
+      "."
+    ],
+    "vector_shape": [
+      1,
+      692
+    ],
+    "nonzero": 10,
+    "top_features": [
+      {
+        "feature": "am",
+        "weight": 0.3878
+      },
+      {
+        "feature": "written",
+        "weight": 0.3878
+      },
+      {
+        "feature": "hall",
+        "weight": 0.3625
+      },
+      {
+        "feature": "begins",
+        "weight": 0.3429
+      },
+      {
+        "feature": "exam",
+        "weight": 0.3268
+      },
+      {
+        "feature": "on",
+        "weight": 0.3268
+      },
+      {
+        "feature": "at",
+        "weight": 0.2912
+      },
+      {
+        "feature": "in",
+        "weight": 0.2659
+      },
+      {
+        "feature": "for",
+        "weight": 0.2589
+      },
+      {
+        "feature": "the",
+        "weight": 0.1188
+      }
+    ],
+    "classifier_label": "Exam",
+    "classifier_confidence": 0.5054835220686059,
+    "actual": {
+      "course_code": "AIE241",
+      "course_name": null,
+      "event_type": "Exam",
+      "event_date_normalized": "2027-02-16",
+      "event_time": "09:30",
+      "location": "Hall 7",
+      "deadline_normalized": null,
+      "deadline_time": null
+    },
+    "provenance": {
+      "event_type": [
+        {
+          "sentence_id": 1,
+          "start": 0,
+          "end": 89,
+          "text": "For AIE241, the invigilated written exam begins on 16 February 2027 at 9:30 am in Hall 7.",
+          "method": "TF-IDF + Logistic Regression"
+        }
+      ],
+      "course_code": {
+        "sentence_id": 1,
+        "start": 4,
+        "end": 10,
+        "text": "AIE241",
+        "method": "regex"
+      },
+      "event_date_raw": {
+        "sentence_id": 1,
+        "start": 51,
+        "end": 67,
+        "text": "16 February 2027",
+        "method": "regex"
+      },
+      "event_time_raw": {
+        "sentence_id": 1,
+        "start": 71,
+        "end": 78,
+        "text": "9:30 am",
+        "method": "regex"
+      },
+      "location": {
+        "sentence_id": 1,
+        "start": 82,
+        "end": 88,
+        "text": "Hall 7",
+        "method": "regex"
+      }
+    }
+  }
+}

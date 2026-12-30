@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#123c51"><title>Smart University Assistant</title><link rel="stylesheet" href="/assets/styles.css"></head>
+<body>
+<div id="app">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#overview"><span class="brand-mark"><svg viewBox="0 0 40 40" fill="none"><path d="m3 15 17-9 17 9-17 9-17-9Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M10 20v9c5 6 15 6 20 0v-9M36 17v12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="m15 14 5-2.5 5 2.5" stroke="#89dfba" stroke-width="2.6" stroke-linecap="round"/></svg></span><span><strong>Smart University</strong><small>ASSISTANT</small></span></a>
+  <div class="uni"><span class="uni-dot"></span><div><strong>Galala University</strong><small>Student workspace</small></div></div>
+  <p class="nav-label">STUDENT PORTAL</p>
+  <nav id="nav"><button data-page="overview" class="active"><span data-icon="grid"></span>Dashboard</button><button data-page="courses"><span data-icon="book"></span>My courses</button><button data-page="grades"><span data-icon="chart"></span>My grades</button><button data-page="planner"><span data-icon="check"></span>Task &amp; study planner</button><button data-page="archive"><span data-icon="archive"></span>Announcements</button><button data-page="schedule"><span data-icon="calendar"></span>Academic schedule</button><button data-page="conflicts"><span data-icon="alert"></span>Conflict center <span class="nav-count" id="warning-count">0</span></button></nav>
+  <p class="nav-label">RESEARCH &amp; TOOLS</p>
+  <nav><button data-page="analyze"><span data-icon="spark"></span>Analyze announcement</button><button data-page="evaluation"><span data-icon="chart"></span>Model evaluation</button></nav>
+  <div class="sidebar-bottom"><div class="system"><i></i><div><strong>NLP workspace</strong><small id="model-state">Checking models…</small></div></div><div class="side-footer">Academic prototype · SIS v2.0</div></div>
+</aside>
+<div class="main">
+  <header><button class="icon-btn mobile-toggle" id="menu" aria-label="Open menu"><span data-icon="menu"></span></button><div class="breadcrumb"><span>Workspace</span><span class="crumb-slash">/</span><strong id="breadcrumb">Overview</strong></div><div class="header-right"><button class="icon-btn notification" id="notification" aria-label="Conflict notifications"><span data-icon="bell"></span><i id="notif-dot"></i></button><div class="avatar">GU</div><div class="profile"><strong>Student</strong><small>Galala University</small></div></div></header>
+  <main id="view"><div class="loading">Loading workspace…</div></main>
+</div>
+</div>
+<div class="overlay hidden" id="overlay"><section class="drawer" role="dialog" aria-modal="true" aria-label="Announcement details"><div id="drawer-content"></div></section></div>
+<div class="toast hidden" id="toast" role="status"></div>
+<script src="/assets/sis.js" defer></script>
+<script src="/assets/app.js" defer></script>
+</body></html>

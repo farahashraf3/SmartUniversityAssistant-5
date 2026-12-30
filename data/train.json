@@ -1,0 +1,452 @@
+[
+  {
+    "id": "train-001",
+    "text": "The final examination takes place in the main hall.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-002",
+    "text": "Midterm exam will be held on Monday morning.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-003",
+    "text": "Quiz 2 is scheduled for next Thursday.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-004",
+    "text": "Students must attend the written test at noon.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-005",
+    "text": "A closed-book final exam is confirmed.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-006",
+    "text": "Examination seating plans have been published.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-007",
+    "text": "The oral assessment begins at nine.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-008",
+    "text": "Prepare for the practical exam in the laboratory.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-009",
+    "text": "The Image Processing quiz is postponed to next week.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-010",
+    "text": "The instructor announced the final assessment date.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-011",
+    "text": "A makeup examination will be available.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-012",
+    "text": "Computer Network midterm testing starts at 10 am.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-013",
+    "text": "The exam duration is two hours.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-014",
+    "text": "Bring your ID card to the exam hall.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-015",
+    "text": "A short graded quiz will cover chapter five.",
+    "label": "Exam"
+  },
+  {
+    "id": "train-016",
+    "text": "Submit your assignment before the end of the week.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-017",
+    "text": "The homework deadline is Friday midnight.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-018",
+    "text": "Project report submissions close tomorrow.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-019",
+    "text": "Upload your coursework to the learning portal.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-020",
+    "text": "The essay must be submitted by Sunday.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-021",
+    "text": "Assignment 4 is due at 5 pm.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-022",
+    "text": "The lab report should be uploaded online.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-023",
+    "text": "Turn in the final project before noon.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-024",
+    "text": "Students need to hand in their written work.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-025",
+    "text": "The programming task is due next Monday.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-026",
+    "text": "The submission deadline was extended.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-027",
+    "text": "Complete the case study and upload the report.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-028",
+    "text": "Submit your group presentation slides by Wednesday.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-029",
+    "text": "The term paper is due this month.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-030",
+    "text": "Homework submissions must include your name.",
+    "label": "Assignment"
+  },
+  {
+    "id": "train-031",
+    "text": "The lecture begins at ten in the morning.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-032",
+    "text": "A tutorial will take place on campus.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-033",
+    "text": "Attend the seminar on data science.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-034",
+    "text": "The weekly class session is scheduled for Tuesday.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-035",
+    "text": "A guest lecture is planned for next week.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-036",
+    "text": "The workshop covers machine learning.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-037",
+    "text": "The instructor will teach the next chapter in class.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-038",
+    "text": "There is a revision lecture tomorrow.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-039",
+    "text": "The laboratory session starts at noon.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-040",
+    "text": "Students should attend the introductory lecture.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-041",
+    "text": "A practical tutorial takes place in the afternoon.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-042",
+    "text": "The optional seminar is open to all students.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-043",
+    "text": "The class will discuss the reading material.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-044",
+    "text": "Attend the course lecture on Monday.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-045",
+    "text": "The research methods workshop starts at 2 pm.",
+    "label": "Lecture"
+  },
+  {
+    "id": "train-046",
+    "text": "The classroom has changed to the new venue.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-047",
+    "text": "The lecture is moved to Room B101.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-048",
+    "text": "Please note a room change for the class.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-049",
+    "text": "The venue has been relocated to another building.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-050",
+    "text": "The class will meet in a different room.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-051",
+    "text": "The new room is Hall 4, not Hall 2.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-052",
+    "text": "The session location has been changed.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-053",
+    "text": "Due to maintenance, the class is moved to Lab 3.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-054",
+    "text": "The tutorial venue change is effective tomorrow.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-055",
+    "text": "The lecture theatre has been reassigned.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-056",
+    "text": "Meet in the new classroom instead of the old one.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-057",
+    "text": "The examination venue has changed.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-058",
+    "text": "A room change is announced for this week.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-059",
+    "text": "The workshop has moved to Building C.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-060",
+    "text": "The seminar is relocated to the new auditorium.",
+    "label": "Room Change"
+  },
+  {
+    "id": "train-061",
+    "text": "Course registration opens next Sunday.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-062",
+    "text": "Enrollment for the new semester starts tomorrow.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-063",
+    "text": "Register for electives before the deadline.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-064",
+    "text": "Tuition fee payment is required for registration.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-065",
+    "text": "The add/drop period closes Friday.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-066",
+    "text": "Students can enroll in the summer course.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-067",
+    "text": "Registration forms must be completed online.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-068",
+    "text": "The enrollment window begins at 9 am.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-069",
+    "text": "Choose your courses through the registration portal.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-070",
+    "text": "Pay the registration fees before noon.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-071",
+    "text": "Academic advising for course enrollment begins.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-072",
+    "text": "Late registration is available this week.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-073",
+    "text": "The registration office will accept new applications.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-074",
+    "text": "The course selection deadline is approaching.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-075",
+    "text": "Enroll in the laboratory section by Tuesday.",
+    "label": "Registration"
+  },
+  {
+    "id": "train-076",
+    "text": "The university library has updated its opening hours.",
+    "label": "General"
+  },
+  {
+    "id": "train-077",
+    "text": "An announcement from student affairs is available.",
+    "label": "General"
+  },
+  {
+    "id": "train-078",
+    "text": "The campus will observe a public holiday.",
+    "label": "General"
+  },
+  {
+    "id": "train-079",
+    "text": "Please check your university email for information.",
+    "label": "General"
+  },
+  {
+    "id": "train-080",
+    "text": "The dean welcomes students to the new semester.",
+    "label": "General"
+  },
+  {
+    "id": "train-081",
+    "text": "Information about campus services is now available.",
+    "label": "General"
+  },
+  {
+    "id": "train-082",
+    "text": "The cafeteria menu has been updated.",
+    "label": "General"
+  },
+  {
+    "id": "train-083",
+    "text": "The administration has published a notice.",
+    "label": "General"
+  },
+  {
+    "id": "train-084",
+    "text": "Student support services are available on campus.",
+    "label": "General"
+  },
+  {
+    "id": "train-085",
+    "text": "The university website contains new information.",
+    "label": "General"
+  },
+  {
+    "id": "train-086",
+    "text": "The library offers new resources for students.",
+    "label": "General"
+  },
+  {
+    "id": "train-087",
+    "text": "Please review the academic policies.",
+    "label": "General"
+  },
+  {
+    "id": "train-088",
+    "text": "Campus access guidelines have been revised.",
+    "label": "General"
+  },
+  {
+    "id": "train-089",
+    "text": "The faculty office will be closed tomorrow.",
+    "label": "General"
+  },
+  {
+    "id": "train-090",
+    "text": "Lost property can be collected from student services.",
+    "label": "General"
+  }
+]

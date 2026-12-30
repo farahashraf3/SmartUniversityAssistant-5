@@ -1,0 +1,1 @@
+PASS: dashboard, courses, persistent grades and CSV, planner, exact conflicts and review, archive, keyword search (semantic excluded), analyze, preview, save, schedule, export, evaluation and responsive mobile rendering.

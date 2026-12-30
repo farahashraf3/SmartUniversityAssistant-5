@@ -1,0 +1,362 @@
+[
+  {
+    "id": "fresh-01",
+    "text": "For AIE241, the invigilated written exam begins on 16 February 2027 at 9:30 am in Hall 7.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Exam",
+        "course_code": "AIE241",
+        "course_name": null,
+        "event_date_normalized": "2027-02-16",
+        "event_time": "09:30",
+        "location": "Hall 7",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-02",
+    "text": "The CSE281 assessment is a closed-book quiz at 2 pm on 18 February 2027 in Lab 8.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Exam",
+        "course_code": "CSE281",
+        "course_name": null,
+        "event_date_normalized": "2027-02-18",
+        "event_time": "14:00",
+        "location": "Lab 8",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-03",
+    "text": "AIE323 students will sit their midterm next Thursday at 11 am. The venue is Room F203.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Exam",
+        "course_code": "AIE323",
+        "course_name": null,
+        "event_date_normalized": "2027-02-11",
+        "event_time": "11:00",
+        "location": "Room F203",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-04",
+    "text": "Upload the CSE271 project prototype before 20 February 2027 at 5 pm.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Assignment",
+        "course_code": "CSE271",
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": "2027-02-20",
+        "deadline_time": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "fresh-05",
+    "text": "Your Operating System coursework is due on 19 February 2027 at 8 pm. Submit a PDF.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Assignment",
+        "course_code": null,
+        "course_name": "Operating System",
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": "2027-02-19",
+        "deadline_time": "20:00"
+      }
+    ]
+  },
+  {
+    "id": "fresh-06",
+    "text": "The AIE241 assignment must be submitted by tomorrow at 6 pm. Include the source code.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Assignment",
+        "course_code": "AIE241",
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": "2027-02-09",
+        "deadline_time": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "fresh-07",
+    "text": "CSE261 has a revision seminar on 15 February 2027 at 1 pm in Room T105.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Lecture",
+        "course_code": "CSE261",
+        "course_name": null,
+        "event_date_normalized": "2027-02-15",
+        "event_time": "13:00",
+        "location": "Room T105",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-08",
+    "text": "For Image Processing, a practical tutorial is scheduled on 17 February 2027 at 10 am in Lab 5.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Lecture",
+        "course_code": null,
+        "course_name": "Image Processing",
+        "event_date_normalized": "2027-02-17",
+        "event_time": "10:00",
+        "location": "Lab 5",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-09",
+    "text": "Join the AIE323 workshop tomorrow at 4 pm in Hall 8.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Lecture",
+        "course_code": "AIE323",
+        "course_name": null,
+        "event_date_normalized": "2027-02-09",
+        "event_time": "16:00",
+        "location": "Hall 8",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-10",
+    "text": "The CSE261 class venue has changed. It will be held in Room K202 on 16 February 2027 at 3 pm.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Room Change",
+        "course_code": "CSE261",
+        "course_name": null,
+        "event_date_normalized": "2027-02-16",
+        "event_time": "15:00",
+        "location": "Room K202",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-11",
+    "text": "The AIE241 session has been relocated to Hall 9; the meeting is on 18 February 2027 at 8 am.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Room Change",
+        "course_code": "AIE241",
+        "course_name": null,
+        "event_date_normalized": "2027-02-18",
+        "event_time": "08:00",
+        "location": "Hall 9",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-12",
+    "text": "CSE251 will use a new room, Room G104, for the class on 22 February 2027 at 12 pm.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Room Change",
+        "course_code": "CSE251",
+        "course_name": null,
+        "event_date_normalized": "2027-02-22",
+        "event_time": "12:00",
+        "location": "Room G104",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-13",
+    "text": "Enrollment for CSE281 closes on 21 February 2027 at 4 pm; reserve your lab section before closing.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Registration",
+        "course_code": "CSE281",
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": "2027-02-21",
+        "deadline_time": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "fresh-14",
+    "text": "The add/drop period for Web Programming opens on 16 February 2027 at 9 am.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Registration",
+        "course_code": null,
+        "course_name": "Web Programming",
+        "event_date_normalized": "2027-02-16",
+        "event_time": "09:00",
+        "location": null,
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-15",
+    "text": "Students can confirm their course registration for AIE323 by 23 February 2027 at noon.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Registration",
+        "course_code": "AIE323",
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": "2027-02-23",
+        "deadline_time": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "fresh-16",
+    "text": "The academic office has published a revised guide to campus Wi-Fi access.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "General",
+        "course_code": null,
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-17",
+    "text": "Parking permits are available at the student services desk. This message is not an exam notice.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "General",
+        "course_code": null,
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-18",
+    "text": "The library has updated its borrowing policy; there is no submission required.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "General",
+        "course_code": null,
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-19",
+    "text": "The AIE241 exam is on 24 February 2027 at 10 am. It will take place in Room Q101. Submit the practice worksheet by 23 February 2027 at 5 pm. Separately, the CSE281 tutorial is on 25 February 2027 at 1 pm in Lab 6.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Exam",
+        "course_code": "AIE241",
+        "course_name": null,
+        "event_date_normalized": "2027-02-24",
+        "event_time": "10:00",
+        "location": "Room Q101",
+        "deadline_normalized": "2027-02-23",
+        "deadline_time": "17:00"
+      },
+      {
+        "event_type": "Lecture",
+        "course_code": "CSE281",
+        "course_name": null,
+        "event_date_normalized": "2027-02-25",
+        "event_time": "13:00",
+        "location": "Lab 6",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  },
+  {
+    "id": "fresh-20",
+    "text": "AIE323 project submission is due next Friday. CSE261 revision lecture is on 25 February 2027 at 10 am in Hall 6.",
+    "reference_date": "2027-02-08",
+    "events": [
+      {
+        "event_type": "Assignment",
+        "course_code": "AIE323",
+        "course_name": null,
+        "event_date_normalized": null,
+        "event_time": null,
+        "location": null,
+        "deadline_normalized": "2027-02-12",
+        "deadline_time": null
+      },
+      {
+        "event_type": "Lecture",
+        "course_code": "CSE261",
+        "course_name": null,
+        "event_date_normalized": "2027-02-25",
+        "event_time": "10:00",
+        "location": "Hall 6",
+        "deadline_normalized": null,
+        "deadline_time": null
+      }
+    ]
+  }
+]
